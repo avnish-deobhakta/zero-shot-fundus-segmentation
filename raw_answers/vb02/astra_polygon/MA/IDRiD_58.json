@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "MA",
+ "image_id": 58,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 16.31,
+ "text": "{\"instances\":[{\"polygon\":[676,621,680,618,686,619,689,622,687,626,683,629,678,628,675,625],\"confidence\":0.84},{\"polygon\":[737,608,741,605,746,606,749,610,747,615,743,618,738,616,736,613],\"confidence\":0.48},{\"polygon\":[1060,170,1065,169,1069,172,1071,177,1069,181,1064,182,1060,179,1058,175],\"confidence\":0.42},{\"polygon\":[1294,382,1298,379,1304,380,1306,384,1304,388,1299,391,1295,389,1293,386],\"confidence\":0.44},{\"polygon\":[1499,355,1504,353,1510,356,1512,360,1510,365,1505,367,1501,365,1498,361],\"confidence\":0.46},{\"polygon\":[920,489,927,485,935,486,942,492,946,498,943,505,936,510,927,509,921,505,917,498],\"confidence\":0.55},{\"polygon\":[1472,990,1477,986,1483,988,1486,993,1484,1000,1480,1004,1475,1003,1472,998],\"confidence\":0.56},{\"polygon\":[1429,991,1436,988,1444,990,1450,995,1451,1002,1446,1007,1438,1008,1431,1005,1427,999],\"confidence\":0.42},{\"polygon\":[398,1226,401,1222,406,1223,410,1227,409,1232,406,1236,401,1234,398,1231],\"confidence\":0.69},{\"polygon\":[808,1293,815,1289,824,1290,830,1296,831,1302,827,1309,820,1311,812,1308,807,1303],\"confidence\":0.54}]}",
+ "error": "",
+ "tok_in": 3544,
+ "tok_out": 494,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.048112,
+ "status": "ok",
+ "n_instances": 10
+}

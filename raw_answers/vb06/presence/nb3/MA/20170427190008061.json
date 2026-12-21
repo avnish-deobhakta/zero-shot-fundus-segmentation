@@ -1,0 +1,19 @@
+{
+ "model_key": "nb3",
+ "kind": "presence",
+ "target": "MA",
+ "image_id": "20170427190008061",
+ "model": "gemini-nano-banana-3",
+ "prompt": "Does this retinal fundus photograph show at least one \"microaneurysm (tiny round red dot)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"present\": false, \"probability\": 0.05}",
+ "cost_usd": 0.05,
+ "tok_in": 1192,
+ "tok_out": 8888,
+ "latency_s": 97.85,
+ "status": "ok",
+ "present": false,
+ "probability": 0.05
+}

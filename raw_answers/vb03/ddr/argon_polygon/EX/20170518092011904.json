@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "20170518092011904",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 99.76,
+ "text": "{\"instances\": [{\"polygon\": [398, 545, 405, 540, 407, 542, 400, 548], \"confidence\": 0.9}, {\"polygon\": [510, 586, 520, 585, 520, 589, 510, 589], \"confidence\": 0.9}, {\"polygon\": [491, 569, 497, 569, 497, 575, 491, 575], \"confidence\": 0.85}, {\"polygon\": [675, 641, 678, 641, 678, 645, 675, 645], \"confidence\": 0.85}, {\"polygon\": [591, 412, 595, 414, 598, 422, 596, 430, 593, 429, 594, 421, 590, 415], \"confidence\": 0.85}, {\"polygon\": [481, 345, 487, 346, 487, 355, 481, 353], \"confidence\": 0.8}, {\"polygon\": [496, 342, 502, 343, 502, 351, 496, 350], \"confidence\": 0.8}, {\"polygon\": [509, 350, 517, 352, 516, 359, 508, 357], \"confidence\": 0.8}, {\"polygon\": [517, 359, 526, 361, 525, 369, 517, 367], \"confidence\": 0.8}, {\"polygon\": [522, 376, 533, 378, 532, 389, 521, 387], \"confidence\": 0.8}, {\"polygon\": [513, 409, 525, 411, 524, 420, 512, 418], \"confidence\": 0.75}, {\"polygon\": [553, 356, 561, 358, 560, 365, 552, 363], \"confidence\": 0.75}, {\"polygon\": [496, 581, 500, 581, 500, 585, 496, 585], \"confidence\": 0.75}, {\"polygon\": [638, 390, 644, 392, 643, 398, 637, 396], \"confidence\": 0.7}, {\"polygon\": [650, 428, 656, 430, 655, 437, 649, 435], \"confidence\": 0.7}]}",
+ "error": "",
+ "tok_in": 1303,
+ "tok_out": 7085,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.146912,
+ "status": "ok",
+ "n_instances": 15
+}

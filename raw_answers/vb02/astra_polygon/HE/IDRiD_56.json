@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "HE",
+ "image_id": 56,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 17.13,
+ "text": "{\"instances\":[{\"polygon\":[1313,382,1321,377,1332,378,1339,383,1347,391,1348,401,1343,407,1332,405,1321,402,1315,395],\"confidence\":0.94},{\"polygon\":[1495,454,1502,450,1508,453,1508,461,1503,467,1496,465,1493,460],\"confidence\":0.65},{\"polygon\":[1597,516,1605,511,1613,514,1616,521,1612,529,1604,530,1597,525],\"confidence\":0.79},{\"polygon\":[1647,677,1654,674,1662,676,1668,682,1665,691,1657,696,1650,692,1646,686],\"confidence\":0.82},{\"polygon\":[1007,989,1018,984,1028,980,1040,977,1052,977,1064,970,1085,968,1093,973,1089,979,1071,982,1055,987,1042,996,1031,1000,1018,997,1008,997],\"confidence\":0.85},{\"polygon\":[1363,1019,1375,1010,1390,1007,1402,1014,1419,1018,1433,1025,1437,1039,1431,1055,1420,1057,1413,1049,1406,1036,1394,1030,1382,1033,1371,1041,1361,1035],\"confidence\":0.74},{\"polygon\":[796,1293,805,1287,817,1285,827,1289,832,1299,828,1310,819,1316,807,1315,798,1307],\"confidence\":0.95},{\"polygon\":[398,1221,403,1217,409,1221,410,1229,405,1235,399,1231],\"confidence\":0.74},{\"polygon\":[949,234,955,231,961,235,961,242,956,248,951,245],\"confidence\":0.55},{\"polygon\":[1412,939,1422,933,1431,932,1431,939,1424,948,1415,953,1409,949],\"confidence\":0.56}]}",
+ "error": "",
+ "tok_in": 3554,
+ "tok_out": 553,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.050552,
+ "status": "ok",
+ "n_instances": 10
+}

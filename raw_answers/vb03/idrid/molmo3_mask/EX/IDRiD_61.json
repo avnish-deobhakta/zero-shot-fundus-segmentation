@@ -1,0 +1,15 @@
+{
+ "arm": "molmo3_mask",
+ "dataset": "idrid",
+ "target": "EX",
+ "image_id": "IDRiD_61",
+ "status": "no_mask",
+ "model": "allenai/Molmo3-8B",
+ "latency_s": 1.3,
+ "text": "<seg id=\"1\">hard exudate (small bright yellow-white deposit with sharp edges)</seg>",
+ "error": "",
+ "prompt": "Segment every hard exudate (small bright yellow-white deposit with sharp edges).",
+ "gpu": "NVIDIA L40S (max_crops 24)",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

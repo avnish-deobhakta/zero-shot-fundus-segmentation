@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "007-3983-200",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 8.01,
+ "text": "{\"instances\":[{\"polygon\":[309,572,313,570,317,573,318,577,315,581,311,582,308,578],\"confidence\":0.52},{\"polygon\":[333,699,336,697,340,698,343,701,342,705,338,707,334,705,332,703],\"confidence\":0.71},{\"polygon\":[317,719,321,717,324,720,324,724,321,727,317,726,315,723],\"confidence\":0.55},{\"polygon\":[350,724,354,721,359,723,361,727,358,732,354,734,350,731,348,728],\"confidence\":0.85},{\"polygon\":[491,692,495,689,499,690,502,694,501,700,498,703,492,702,489,698],\"confidence\":0.88},{\"polygon\":[522,665,526,663,530,665,531,668,528,671,523,671,520,668],\"confidence\":0.45}]}",
+ "error": "",
+ "tok_in": 2569,
+ "tok_out": 241,
+ "in_w": 1380,
+ "in_h": 1382,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 1380 px wide and 1382 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.030192,
+ "status": "ok",
+ "n_instances": 6
+}

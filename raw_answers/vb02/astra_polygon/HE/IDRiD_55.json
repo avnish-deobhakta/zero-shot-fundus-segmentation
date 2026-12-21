@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "HE",
+ "image_id": 55,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 16.41,
+ "text": "{\"instances\":[{\"polygon\":[1341,800,1348,797,1358,799,1365,806,1368,818,1372,827,1369,834,1362,839,1354,836,1350,830,1347,821,1340,816,1337,810],\"confidence\":0.88},{\"polygon\":[802,1291,811,1286,820,1286,828,1291,832,1299,831,1307,825,1314,815,1316,805,1311,800,1302],\"confidence\":0.91},{\"polygon\":[956,329,964,314,979,304,987,290,993,277,1003,274,1018,283,1031,300,1044,308,1064,309,1084,319,1099,334,1111,351,1113,370,1106,386,1095,395,1078,393,1062,382,1051,367,1047,345,1034,334,1021,332,1014,341,1001,341,992,332,981,329,967,338,957,342],\"confidence\":0.63},{\"polygon\":[1091,750,1097,747,1104,751,1110,756,1110,762,1103,766,1097,764,1092,759],\"confidence\":0.54},{\"polygon\":[748,759,754,756,761,757,765,762,762,768,755,770,749,766],\"confidence\":0.49},{\"polygon\":[1124,926,1130,921,1138,923,1144,930,1142,938,1136,943,1129,941,1124,935],\"confidence\":0.54},{\"polygon\":[1272,828,1281,822,1291,824,1299,830,1302,840,1298,850,1290,853,1282,848,1276,841],\"confidence\":0.49},{\"polygon\":[1193,481,1197,479,1201,483,1201,489,1197,492,1193,488],\"confidence\":0.48}]}",
+ "error": "",
+ "tok_in": 3554,
+ "tok_out": 506,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.048672,
+ "status": "ok",
+ "n_instances": 8
+}

@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "HE",
+ "image_id": 77,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 56.81,
+ "text": "{\"instances\": [{\"polygon\": [645, 101, 657, 110, 667, 132, 671, 155, 667, 164, 657, 157, 652, 139, 644, 118], \"confidence\": 0.95}, {\"polygon\": [226, 677, 234, 682, 234, 694, 227, 706, 218, 706, 217, 694, 222, 683], \"confidence\": 0.92}, {\"polygon\": [162, 698, 169, 698, 171, 704, 168, 709, 162, 708, 161, 703], \"confidence\": 0.9}, {\"polygon\": [187, 745, 193, 745, 195, 750, 193, 756, 187, 755, 186, 750], \"confidence\": 0.9}, {\"polygon\": [508, 608, 514, 608, 516, 613, 514, 618, 508, 618, 507, 613], \"confidence\": 0.88}, {\"polygon\": [391, 945, 403, 945, 409, 954, 406, 965, 394, 967, 387, 957], \"confidence\": 0.85}, {\"polygon\": [176, 707, 181, 707, 182, 711, 180, 715, 176, 714, 175, 710], \"confidence\": 0.75}, {\"polygon\": [242, 645, 248, 646, 249, 652, 245, 656, 241, 653], \"confidence\": 0.72}, {\"polygon\": [154, 589, 160, 589, 162, 595, 159, 600, 154, 599, 153, 594], \"confidence\": 0.7}, {\"polygon\": [532, 498, 537, 498, 538, 503, 536, 507, 532, 506], \"confidence\": 0.68}, {\"polygon\": [398, 214, 404, 214, 406, 219, 403, 224, 398, 223], \"confidence\": 0.65}, {\"polygon\": [689, 151, 696, 152, 698, 158, 694, 163, 688, 160], \"confidence\": 0.62}, {\"polygon\": [192, 503, 198, 503, 200, 509, 197, 514, 192, 513], \"confidence\": 0.55}, {\"polygon\": [764, 233, 769, 233, 770, 238, 767, 242, 763, 240], \"confidence\": 0.5}]}",
+ "error": "",
+ "tok_in": 1336,
+ "tok_out": 4006,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.085464,
+ "status": "ok",
+ "n_instances": 14
+}

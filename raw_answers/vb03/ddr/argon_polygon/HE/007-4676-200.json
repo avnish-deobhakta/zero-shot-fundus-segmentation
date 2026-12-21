@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "007-4676-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 51.07,
+ "text": "{\"instances\": [{\"polygon\": [[842, 351], [839, 353], [838, 356], [839, 359], [842, 360], [845, 359], [846, 356], [845, 352]], \"confidence\": 0.88}, {\"polygon\": [[742, 179], [738, 181], [736, 185], [738, 190], [743, 191], [747, 189], [748, 184], [746, 180]], \"confidence\": 0.86}, {\"polygon\": [[216, 314], [211, 316], [209, 320], [211, 325], [217, 326], [222, 324], [223, 319], [220, 315]], \"confidence\": 0.85}, {\"polygon\": [[838, 316], [833, 318], [831, 323], [833, 328], [838, 330], [843, 328], [845, 323], [843, 318]], \"confidence\": 0.82}, {\"polygon\": [[436, 351], [433, 352], [432, 354], [433, 357], [436, 357], [439, 356], [439, 353]], \"confidence\": 0.78}, {\"polygon\": [[681, 257], [679, 259], [678, 262], [680, 265], [683, 265], [685, 262], [684, 258]], \"confidence\": 0.75}, {\"polygon\": [[721, 755], [718, 758], [716, 763], [718, 766], [721, 766], [724, 762], [724, 757]], \"confidence\": 0.72}, {\"polygon\": [[321, 584], [315, 586], [313, 591], [316, 596], [322, 597], [327, 595], [329, 590], [326, 585]], \"confidence\": 0.68}, {\"polygon\": [[644, 219], [641, 221], [640, 224], [642, 227], [646, 228], [649, 225], [648, 221]], \"confidence\": 0.65}, {\"polygon\": [[564, 439], [561, 441], [560, 445], [562, 448], [565, 448], [567, 444], [566, 440]], \"confidence\": 0.62}, {\"polygon\": [[541, 408], [538, 410], [537, 413], [539, 415], [543, 415], [544, 412], [543, 409]], \"confidence\": 0.6}, {\"polygon\": [[581, 123], [576, 125], [575, 129], [578, 132], [583, 133], [587, 130], [586, 125]], \"confidence\": 0.55}, {\"polygon\": [[605, 103], [600, 105], [599, 109], [601, 113], [606, 114], [610, 111], [609, 105]], \"confidence\": 0.52}]}",
+ "error": "",
+ "tok_in": 1318,
+ "tok_out": 2895,
+ "in_w": 2048,
+ "in_h": 2048,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.063172,
+ "status": "ok",
+ "n_instances": 13
+}

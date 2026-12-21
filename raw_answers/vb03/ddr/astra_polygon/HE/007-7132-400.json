@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "007-7132-400",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 23.26,
+ "text": "{\"instances\":[{\"polygon\":[914,436,920,431,928,432,936,436,935,442,929,447,920,445,915,442],\"confidence\":0.9},{\"polygon\":[1006,420,1013,416,1022,415,1030,418,1037,424,1040,429,1031,428,1022,425,1014,425],\"confidence\":0.91},{\"polygon\":[86,556,92,551,103,549,114,548,111,556,106,563,109,572,107,579,98,580,91,575,88,567],\"confidence\":0.76},{\"polygon\":[140,659,148,649,161,643,177,639,193,642,207,647,217,650,212,660,203,669,198,681,185,689,168,693,153,690,145,682,140,671],\"confidence\":0.98},{\"polygon\":[550,710,558,705,568,705,577,702,587,703,586,709,578,713,568,713,557,717,551,716],\"confidence\":0.57},{\"polygon\":[782,733,788,724,794,719,806,718,818,720,821,725,815,733,806,740,796,742,785,739],\"confidence\":0.87},{\"polygon\":[353,831,359,826,366,827,373,832,380,835,376,842,367,841,359,837,353,836],\"confidence\":0.75},{\"polygon\":[333,841,339,838,345,839,347,844,341,847,335,846],\"confidence\":0.59},{\"polygon\":[211,862,216,856,224,852,231,854,233,859,226,865,217,868,212,868],\"confidence\":0.61},{\"polygon\":[37,856,51,852,66,853,83,857,97,864,105,874,114,879,112,889,104,895,91,893,80,888,65,890,50,884,44,874],\"confidence\":0.92},{\"polygon\":[108,902,116,893,127,886,140,882,154,883,167,887,181,890,199,890,212,886,224,880,237,874,248,876,251,883,245,892,236,899,230,909,217,916,202,921,187,923,170,920,156,916,146,910,136,910,126,917,116,917,110,913],\"confidence\":0.96},{\"polygon\":[274,882,283,879,296,878,307,875,323,874,338,872,349,874,359,872,363,879,375,881,384,883,382,890,374,895,362,895,349,891,338,887,324,885,310,887,295,891,283,890,276,888],\"confidence\":0.92},{\"polygon\":[387,875,390,870,398,867,406,866,413,871,409,878,404,880,403,887,397,889,391,885],\"confidence\":0.89},{\"polygon\":[96,955,108,946,122,943,136,945,151,950,157,957,150,968,136,974,117,978,102,976,95,969],\"confidence\":0.78},{\"polygon\":[1285,1028,1290,1021,1298,1018,1304,1020,1303,1029,1299,1035,1292,1033],\"confidence\":0.62},{\"polygon\":[1340,1026,1346,1019,1354,1013,1366,1011,1376,1015,1375,1021,1366,1027,1353,1030,1343,1031],\"confidence\":0.78}]}",
+ "error": "",
+ "tok_in": 2556,
+ "tok_out": 918,
+ "in_w": 1515,
+ "in_h": 1275,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. The image is 1515 px wide and 1275 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.057168,
+ "status": "ok",
+ "n_instances": 16
+}

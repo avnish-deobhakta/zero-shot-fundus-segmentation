@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "SE",
+ "image_id": 59,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 10.92,
+ "text": "{\"instances\":[{\"polygon\":[906,81,917,66,934,54,954,47,976,42,1001,39,1027,38,1051,38,1068,42,1075,52,1072,65,1063,79,1048,91,1030,99,1008,110,987,121,970,126,956,122,939,115,925,105,913,96],\"confidence\":0.97},{\"polygon\":[465,320,466,301,470,284,473,266,481,254,497,248,518,247,536,251,550,254,552,263,546,277,535,289,528,304,520,322,509,337,495,345,480,345,470,337],\"confidence\":0.96},{\"polygon\":[622,448,628,428,636,408,643,388,654,373,671,366,687,365,701,373,713,381,723,397,731,415,733,431,725,448,711,462,694,473,674,480,651,485,635,484,624,473,620,462],\"confidence\":0.96},{\"polygon\":[1344,1174,1349,1154,1359,1138,1373,1127,1388,1121,1403,1123,1415,1132,1422,1146,1421,1164,1416,1181,1407,1200,1396,1213,1383,1221,1369,1217,1357,1206,1348,1191],\"confidence\":0.89}]}",
+ "error": "",
+ "tok_in": 3552,
+ "tok_out": 387,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"soft exudate (cotton wool spot: pale fluffy white patch with blurred edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.043896,
+ "status": "ok",
+ "n_instances": 4
+}

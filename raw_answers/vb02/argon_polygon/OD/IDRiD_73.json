@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "OD",
+ "image_id": 73,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 21.74,
+ "text": "{\"instances\": [{\"polygon\": [745, 373, 767, 378, 786, 392, 801, 416, 809, 445, 811, 478, 805, 513, 793, 543, 775, 567, 753, 580, 731, 580, 710, 567, 695, 544, 687, 514, 685, 480, 688, 445, 697, 415, 712, 391, 728, 378], \"confidence\": 0.98}]}",
+ "error": "",
+ "tok_in": 1323,
+ "tok_out": 948,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"optic disc (optic nerve head)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.024252,
+ "status": "ok",
+ "n_instances": 1
+}

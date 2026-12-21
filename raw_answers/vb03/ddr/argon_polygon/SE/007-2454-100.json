@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "SE",
+ "image_id": "007-2454-100",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 71.0,
+ "text": "{\"instances\": [{\"polygon\": [808, 250, 817, 254, 822, 263, 823, 274, 820, 283, 814, 286, 806, 282, 801, 273, 799, 262, 802, 253], \"confidence\": 0.93}, {\"polygon\": [465, 934, 474, 937, 479, 943, 479, 953, 474, 960, 465, 963, 456, 960, 451, 953, 451, 943, 457, 937], \"confidence\": 0.84}, {\"polygon\": [444, 435, 452, 439, 455, 448, 453, 458, 446, 462, 438, 458, 435, 449, 437, 439], \"confidence\": 0.65}]}",
+ "error": "",
+ "tok_in": 1289,
+ "tok_out": 3561,
+ "in_w": 2048,
+ "in_h": 1536,
+ "prompt": "Segment every instance of \"soft exudate (cotton wool spot: pale fluffy white patch with blurred edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.076376,
+ "status": "ok",
+ "n_instances": 3
+}

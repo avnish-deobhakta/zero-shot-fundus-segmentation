@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-3780-200",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 12.15,
+ "text": "{\"instances\":[{\"polygon\":[1327,277,1331,277,1334,279,1334,283,1331,286,1327,285,1325,282,1325,279],\"confidence\":0.68},{\"polygon\":[1331,298,1335,298,1337,301,1336,304,1333,305,1330,303,1329,300],\"confidence\":0.46},{\"polygon\":[699,425,703,425,705,428,704,431,701,433,697,432,695,429,696,427],\"confidence\":0.67},{\"polygon\":[824,469,828,469,831,472,832,477,830,481,826,482,823,479,824,475,822,472],\"confidence\":0.68},{\"polygon\":[492,478,495,477,498,479,497,483,494,485,491,484,490,481],\"confidence\":0.45},{\"polygon\":[820,516,824,517,827,520,826,524,823,526,819,524,818,521],\"confidence\":0.47},{\"polygon\":[752,648,755,647,758,649,758,652,756,654,753,654,751,652],\"confidence\":0.4},{\"polygon\":[787,756,790,755,792,757,792,760,790,762,787,761,786,759],\"confidence\":0.41},{\"polygon\":[623,778,627,778,629,780,628,784,625,786,622,784,621,781],\"confidence\":0.48},{\"polygon\":[717,782,721,782,724,785,723,789,720,791,717,790,715,786],\"confidence\":0.85},{\"polygon\":[808,791,812,791,814,794,813,797,809,798,806,796,806,793],\"confidence\":0.54},{\"polygon\":[805,804,808,804,810,807,809,810,806,811,804,809,803,806],\"confidence\":0.38}]}",
+ "error": "",
+ "tok_in": 3544,
+ "tok_out": 476,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.047392,
+ "status": "ok",
+ "n_instances": 12
+}

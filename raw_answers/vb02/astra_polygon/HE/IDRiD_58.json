@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "HE",
+ "image_id": 58,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 13.17,
+ "text": "{\"instances\":[{\"polygon\":[912,488,917,484,925,484,932,488,940,488,946,493,948,499,944,505,937,509,929,507,921,509,915,504,911,497],\"confidence\":0.85},{\"polygon\":[807,1293,812,1287,821,1286,828,1290,832,1297,831,1306,826,1312,818,1313,811,1309,806,1302],\"confidence\":0.91},{\"polygon\":[796,1119,801,1116,807,1117,812,1122,812,1128,807,1131,801,1130,797,1126],\"confidence\":0.52},{\"polygon\":[1419,992,1427,989,1435,991,1441,994,1449,991,1454,996,1451,1003,1445,1008,1437,1008,1429,1004,1423,1001],\"confidence\":0.68},{\"polygon\":[1471,991,1477,987,1482,989,1485,995,1484,1003,1481,1009,1476,1009,1472,1003],\"confidence\":0.64},{\"polygon\":[1498,354,1503,352,1511,355,1513,361,1509,366,1503,367,1498,363],\"confidence\":0.46},{\"polygon\":[1577,382,1585,375,1593,373,1599,378,1598,387,1591,397,1584,401,1578,397,1575,391],\"confidence\":0.49},{\"polygon\":[673,622,679,618,686,618,691,623,688,628,681,632,675,629],\"confidence\":0.48}]}",
+ "error": "",
+ "tok_in": 3554,
+ "tok_out": 431,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.045672,
+ "status": "ok",
+ "n_instances": 8
+}

@@ -1,0 +1,124 @@
+code,image_id,model_key,cls,types,marked_px,n_regions,window_x0,window_y0,window_side,share_of_marks_in_window,in_w,in_h,answer,what,note,has_drusen,photo_read
+c001,20170427184014775,argon,bright,EX,769,7,680,369,996,1.0,2048,1365,drusen,,,True,drusen
+c002,20170429221856724,astra,bright,EX,110,4,588,315,663,1.0,2048,1365,drusen,,,True,drusen
+c003,20170429215416790,nb3,bright,SE,2529,2,698,691,478,1.0,2048,1365,reflex,,,False,drusen
+c004,20170420141214839,argon,bright,EX,203,2,740,352,662,1.0,2048,1536,drusen,,,True,drusen
+c005,20170427184207246,argon,red,"HE,MA",307,3,1088,454,478,1.0,2048,1365,nothing,,,False,other finding
+c006,20170429230712355,argon,red,MA,98,1,873,402,478,1.0,2048,1365,nothing,,,False,other finding
+c007,20170428163058180,nb3,bright,SE,4305,1,733,518,538,1.0,2048,1536,artifact,,,False,other finding
+c008,20170427204739830,argon,red,MA,203,2,770,492,478,1.0,2048,1365,mixed,normal structure,,False,drusen
+c009,20170429230712355,astra,bright,"EX,SE",4503,2,571,393,636,1.0,2048,1365,mixed,"drusen, reflex or sheen","One is on drusen, the other on sheen",True,other finding
+c010,20170429222219419,astra,bright,EX,137,1,951,582,478,1.0,2048,1365,drusen,,,True,drusen
+c011,20170414155517791,argon,red,MA,340,3,88,448,678,1.0,1380,1382,nothing,,,False,normal
+c012,20170418100259938,argon,red,"HE,MA",155,1,1026,36,538,1.0,2048,1536,other,other finding,Small pigmented lesion,False,drusen
+c013,20170428111539654,astra,bright,SE,585,1,70,477,484,1.0,1380,1382,reflex,,,False,other finding
+c014,20170429204914816,argon,red,MA,69,2,583,328,478,1.0,2048,1365,nothing,,,False,drusen
+c015,20170430195511875,astra,bright,EX,31,1,998,417,478,1.0,2048,1365,drusen,,,True,drusen
+c016,20170420095437692,argon,red,MA,159,2,1080,633,538,1.0,2048,1536,nothing,,,False,other finding
+c017,20170429203054497,argon,bright,"EX,SE",3369,8,474,161,1023,1.0,2048,1365,drusen,,,True,drusen
+c018,20170430201121491,argon,bright,EX,131,1,939,430,478,1.0,2048,1365,drusen,,,True,drusen
+c019,20170427190008061,astra,bright,EX,1060,13,740,168,803,1.0,2048,1365,drusen,,,True,drusen
+c020,20170430204301874,argon,bright,EX,763,6,513,38,1023,1.0,2048,1365,drusen,,,True,drusen
+c021,20170429203344819,nb3,bright,"EX,SE",12150,6,608,577,478,1.0,2048,1365,mixed,"drusen, reflex or sheen","Some on drusen, some are sheen",True,drusen
+c022,20170429212713198,argon,red,MA,181,3,657,382,797,1.0,2048,1365,mixed,reflex or sheen,Temporal lesion on nothing; the other two appear to be on lesions you can see,False,drusen
+c023,20170417113313915,nb3,bright,SE,1312,1,652,447,478,1.0,2048,1365,drusen,,,True,drusen
+c024,20170427091715561,argon,red,"HE,MA",1250,4,811,286,1037,1.0,2048,1536,nothing,,,False,normal
+c025,20170428151436386,argon,red,"HE,MA",407,1,824,261,555,1.0,2048,1585,structure,,,False,other finding
+c026,20170427092253018,argon,red,MA,76,1,696,390,538,1.0,2048,1536,nothing,,,False,normal
+c027,20170417152832053,nb3,bright,SE,8129,1,745,506,538,1.0,2048,1536,reflex,,,False,other finding
+c028,20170427184207246,argon,bright,"EX,SE",688,2,872,319,478,1.0,2048,1365,reflex,,,False,other finding
+c029,20170429225400728,argon,bright,EX,73,2,618,268,820,1.0,2048,1365,drusen,,,True,other finding
+c030,20170417113313915,argon,red,"HE,MA",723,6,504,363,478,1.0,2048,1365,mixed,drusen,"Drusen for some, nothing for others (mostly not",True,drusen
+c031,20170430201121491,argon,red,MA,156,2,819,396,478,1.0,2048,1365,nothing,,,False,drusen
+c032,20170426085909496,argon,red,"HE,MA",882,5,942,446,538,1.0,2048,1536,nothing,,,False,normal
+c033,20170426134053910,nb3,red,MA,1864,53,558,164,1023,1.0,2048,1365,drusen,,,True,drusen
+c034,20170428144006815,nb3,bright,"EX,SE",88964,187,659,343,911,1.0,2048,1365,reflex,,,False,other finding
+c035,20170428144006815,argon,red,MA,469,4,804,579,571,1.0,2048,1365,reflex,,,False,other finding
+c036,20170413112758639,nb3,bright,EX,1323,44,1042,305,707,1.0,2048,1365,structure,,,False,drusen
+c037,20170429203344819,argon,red,"HE,MA",809,5,743,387,478,1.0,2048,1365,mixed,drusen,,True,drusen
+c038,20170413151851880,nb3,bright,SE,65467,209,285,332,812,1.0,1536,1152,reflex,,,False,other finding
+c039,20170428082500827,argon,red,"HE,MA",784,6,895,528,479,1.0,2048,1369,nothing,,,False,other finding
+c040,20170428090925638,argon,bright,EX,754,1,652,248,538,1.0,2048,1536,drusen,,,True,drusen
+c041,20170427184014775,nb3,bright,"EX,SE",3678,11,614,835,478,1.0,2048,1365,drusen,,,True,drusen
+c042,20170428163615176,nb3,bright,SE,21013,1,1092,630,538,1.0,2048,1536,reflex,,,False,other finding
+c043,20170413114550593,argon,red,MA,108,1,448,396,484,1.0,1380,1382,nothing,,,False,other finding
+c044,20170429203054497,nb3,bright,"EX,SE",3145,8,346,457,478,1.0,2048,1365,drusen,,,True,drusen
+c045,20170427190008061,nb3,bright,"EX,SE",33023,44,1044,545,545,1.0,2048,1365,drusen,,,True,drusen
+c046,20170427185111357,astra,bright,"EX,SE",332,1,567,462,478,1.0,2048,1365,drusen,,,True,drusen
+c047,20170426082359710,argon,red,MA,216,2,1007,299,538,1.0,2048,1536,nothing,,,False,normal
+c048,20170426134053910,astra,bright,EX,22,1,1242,182,478,1.0,2048,1365,drusen,,,True,drusen
+c049,20170429203344819,astra,bright,EX,193,2,643,435,478,1.0,2048,1365,drusen,,,True,drusen
+c050,20170426085909496,argon,bright,EX,217,2,885,440,538,1.0,2048,1536,nothing,,,False,normal
+c051,20170413112758639,argon,red,"HE,MA",1332,9,803,35,887,1.0,2048,1365,drusen,,,True,drusen
+c052,20170429203344819,argon,bright,EX,196,4,658,438,478,1.0,2048,1365,drusen,,,True,drusen
+c053,20170429205302250,argon,red,MA,324,3,999,251,533,1.0,2048,1365,mixed,drusen,Inferior lesion looks like drusen,True,normal
+c054,20170429223751001,argon,red,"HE,MA",361,2,1138,468,478,1.0,2048,1365,nothing,,,False,other finding
+c055,20170428090925638,astra,bright,"EX,SE",4286,2,712,390,538,1.0,2048,1536,mixed,"drusen, reflex or sheen","Superior lesion drusen, inferior lesion sheen/reflex",True,drusen
+c056,20170429215416790,argon,red,MA,92,1,773,633,478,1.0,2048,1365,nothing,,,False,drusen
+c057,20170430193255619,argon,bright,EX,182,1,566,384,478,1.0,2048,1365,drusen,,,True,drusen
+c058,20170428111539654,argon,red,"HE,MA",514,3,494,626,484,1.0,1380,1382,structure,,,False,other finding
+c059,20170429221856724,argon,red,MA,71,1,811,427,478,1.0,2048,1365,nothing,,,False,drusen
+c060,20170414102629794,argon,red,MA,67,1,707,393,478,1.0,2048,1365,nothing,,,False,drusen
+c061,20170429204130322,argon,red,MA,95,1,851,478,478,1.0,2048,1365,reflex,,,False,other finding
+c062,20170429230712355,argon,bright,SE,6720,1,431,571,478,1.0,2048,1365,reflex,,,False,other finding
+c063,20170428163058180,argon,red,"HE,MA",575,5,324,429,866,1.0,2048,1536,mixed,other finding,"Pigmentation temporally, the rest nothing visible",False,other finding
+c064,20170428163615176,argon,red,MA,104,1,1037,753,538,1.0,2048,1536,reflex,,,False,other finding
+c065,20170429221856724,argon,bright,EX,1668,11,412,183,868,1.0,2048,1365,drusen,,,True,drusen
+c066,20170429221348614,argon,red,"HE,MA",250,2,835,378,478,1.0,2048,1365,nothing,,,False,normal
+c067,20170429214952435,argon,red,MA,95,1,733,226,478,1.0,2048,1365,drusen,,,True,drusen
+c068,20170413114550593,argon,bright,EX,25,1,646,254,484,1.0,1380,1382,artifact,,,False,other finding
+c069,20170430201121491,astra,bright,EX,60,2,940,433,478,1.0,2048,1365,drusen,,,True,drusen
+c070,20170428090925638,argon,red,MA,463,3,539,202,538,1.0,2048,1536,drusen,,"Superior is drusen, otherwise nothing visible",True,drusen
+c071,20170429222219419,argon,red,MA,176,2,1026,451,478,1.0,2048,1365,mixed,reflex or sheen,Foveal reflex for the nasal lesion; temporal one is nothing visible,False,drusen
+c072,20170413133507278,nb3,red,HE,13656,2,916,796,478,1.0,2048,1365,structure,,,False,other finding
+c073,20170427185111357,nb3,bright,"EX,SE",582,1,566,463,478,1.0,2048,1365,drusen,,,True,drusen
+c074,20170430195511875,argon,red,"HE,MA",833,6,895,485,605,1.0,2048,1365,mixed,retinopathy lesion,Most inferior and nasal one is hemorrhage; the others are nothing visible,False,drusen
+c075,20170418100259938,astra,bright,EX,531,4,135,171,1152,0.896,2048,1536,drusen,,,True,drusen
+c076,20170429222219419,nb3,bright,"EX,SE",630,1,951,582,478,1.0,2048,1365,drusen,,,True,drusen
+c077,20170430195511875,argon,bright,EX,101,2,1003,428,478,1.0,2048,1365,drusen,,,True,drusen
+c078,20170426134053910,argon,red,"HE,MA",3600,6,621,342,1023,1.0,2048,1365,mixed,drusen,Drusen is the inferior foveal circle; the rest are nothing visible under the marks,True,drusen
+c079,20170427185111357,argon,red,MA,53,1,852,353,478,1.0,2048,1365,nothing,,,False,drusen
+c080,20170429203349506,argon,bright,EX,38,1,686,142,478,1.0,2048,1365,drusen,,,True,normal
+c081,20170430201121491,nb3,bright,"EX,SE",228,2,940,431,478,1.0,2048,1365,drusen,,,True,drusen
+c082,20170414080303709,nb3,bright,SE,27051,1,553,784,538,1.0,2048,1536,structure,,,False,drusen
+c083,20170427190008061,argon,bright,EX,15962,20,696,132,925,1.0,2048,1365,drusen,,,True,drusen
+c084,20170420095437692,nb3,bright,SE,11039,1,742,521,538,1.0,2048,1536,reflex,,,False,other finding
+c085,20170418100259938,nb3,bright,SE,8830,1,461,482,538,1.0,2048,1536,drusen,,,True,drusen
+c086,20170426134053910,nb3,bright,"EX,SE",16365,376,404,150,1023,1.0,2048,1365,drusen,,,True,drusen
+c087,20170414102629794,astra,bright,EX,27,1,537,397,478,1.0,2048,1365,drusen,,,True,drusen
+c088,20170427185111357,argon,bright,EX,215,1,561,460,478,1.0,2048,1365,drusen,,,True,drusen
+c089,20170413151851880,argon,red,"HE,MA",375,3,288,166,687,1.0,1536,1152,nothing,,,False,other finding
+c090,20170429202013692,argon,red,"HE,MA",250,2,1215,471,478,1.0,2048,1365,nothing,,,False,normal
+c091,20170430193255619,argon,red,"HE,MA",1340,2,733,278,478,1.0,2048,1365,mixed,artifact,,False,drusen
+c092,20170417105537128,argon,red,"HE,MA",1191,4,709,364,970,1.0,2048,1365,nothing,,,False,other finding
+c093,20170414114604302,argon,red,MA,109,2,632,413,403,1.0,1536,1152,mixed,drusen,,True,drusen
+c094,20170413133507278,nb3,bright,SE,7087,1,795,418,478,1.0,2048,1365,artifact,,,False,other finding
+c095,20170420141214839,astra,bright,EX,185,1,1059,413,538,1.0,2048,1536,drusen,,,True,drusen
+c096,20170429222219419,argon,bright,EX,315,5,539,58,855,1.0,2048,1365,drusen,,,True,drusen
+c097,20170417152832053,argon,bright,SE,5391,1,725,506,538,1.0,2048,1536,reflex,,,False,other finding
+c098,20170427190008061,argon,red,"HE,MA",2014,8,1031,385,595,1.0,2048,1365,drusen,,,True,drusen
+c099,20170429212713198,astra,bright,EX,38,2,763,405,478,1.0,2048,1365,drusen,,,True,drusen
+c100,20170427190008061,nb3,red,MA,1596,27,778,358,805,1.0,2048,1365,drusen,,,True,drusen
+c101,20170429210801172,nb3,bright,SE,72155,52,514,237,1023,1.0,2048,1365,structure,,,False,drusen
+c102,20170417152832053,argon,red,"HE,MA",1940,2,452,731,538,1.0,2048,1536,mixed,drusen,,True,other finding
+c103,20170427184431937,nb3,bright,SE,26212,8,1043,657,478,1.0,2048,1365,structure,,,False,other finding
+c104,20170429212956304,astra,bright,EX,73,1,650,511,478,1.0,2048,1365,drusen,,,True,drusen
+c105,20170413133507278,astra,bright,SE,5252,1,792,415,478,1.0,2048,1365,reflex,,,False,other finding
+c106,20170429205648335,argon,red,"HE,MA",634,4,488,420,771,1.0,2048,1365,nothing,,,False,normal
+c107,20170430204301874,argon,red,"HE,MA",553,4,582,442,560,1.0,2048,1365,mixed,drusen,,True,drusen
+c108,20170428151436386,nb3,bright,SE,76559,207,308,839,746,1.0,2048,1585,structure,,,False,other finding
+c109,20170427184014775,argon,red,MA,300,3,932,544,648,1.0,2048,1365,nothing,,,False,drusen
+c110,20170414080303709,argon,bright,SE,6105,1,741,506,538,1.0,2048,1536,reflex,,,False,drusen
+c111,20170429203054497,argon,red,"HE,MA",2687,7,280,130,1023,1.0,2048,1365,drusen,,,True,drusen
+c112,20170430204301874,nb3,bright,SE,1284,2,494,165,707,1.0,2048,1365,drusen,,,True,drusen
+c113,20170428091724893,argon,red,"HE,MA",865,4,455,87,1152,1.0,2048,1536,mixed,other finding,Pigmented lesion on disc,False,other finding
+c114,20170427184014775,astra,bright,EX,204,2,666,887,478,1.0,2048,1365,drusen,,,True,drusen
+c115,20170413112758639,argon,bright,EX,187,3,1125,367,478,1.0,2048,1365,drusen,,,True,drusen
+c116,20170429204451100,nb3,bright,SE,86560,17,547,429,831,1.0,2048,1365,reflex,,,False,other finding
+c117,20170430175940285,nb3,bright,EX,88,1,1138,820,478,1.0,2048,1365,drusen,,,True,drusen
+c118,20170418100259938,argon,bright,EX,1075,11,754,103,1152,0.867,2048,1536,mixed,drusen,,True,drusen
+c119,20170417113313915,argon,bright,EX,823,4,411,345,547,1.0,2048,1365,drusen,,,True,drusen
+c120,20170426134053910,argon,bright,EX,8949,63,416,176,1023,0.989,2048,1365,drusen,,,True,drusen
+c121,20170427184207246,nb3,bright,SE,2902,1,880,322,478,1.0,2048,1365,reflex,,,False,other finding
+c122,20170429203054497,astra,bright,EX,46,3,832,206,478,1.0,2048,1365,drusen,,,True,drusen
+c123,20170427204739830,astra,red,MA,77,1,818,405,478,1.0,2048,1365,nothing,,,False,drusen

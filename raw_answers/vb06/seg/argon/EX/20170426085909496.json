@@ -1,0 +1,17 @@
+{
+ "model_key": "argon",
+ "kind": "seg",
+ "target": "EX",
+ "image_id": "20170426085909496",
+ "model": "gemini-4-argon",
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "in_w": 2048,
+ "in_h": 1536,
+ "error": "",
+ "text": "{\"instances\": [{\"polygon\": [603, 408, 601, 410, 600, 413, 602, 416, 605, 415, 606, 412, 605, 409], \"confidence\": 0.86}, {\"polygon\": [524, 509, 522, 511, 521, 514, 524, 516, 526, 515, 527, 512, 526, 510], \"confidence\": 0.83}]}",
+ "cost_usd": 0.028708,
+ "tok_in": 1287,
+ "tok_out": 1178,
+ "latency_s": 21.83,
+ "status": "ok"
+}

@@ -1,0 +1,16 @@
+{
+ "arm": "nb3_presence",
+ "target": "EX",
+ "image_id": "007-2408-100",
+ "model": "gemini-nano-banana-3",
+ "prompt": "Does this retinal fundus photograph show at least one \"hard exudate (small bright yellow-white deposit with sharp edges)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "error": "",
+ "text": "{\"present\": true, \"probability\": 0.98}",
+ "cost_usd": 0.05,
+ "tok_in": 1196,
+ "tok_out": 1174,
+ "latency_s": 12.41,
+ "status": "ok",
+ "present": true,
+ "probability": 0.98
+}

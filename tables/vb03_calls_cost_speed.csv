@@ -1,0 +1,6 @@
+arm,model,designed,on_drive,ok,no_mask,parse_error,error,median_latency_s,est_api_cost_usd,max_aspect_mismatch_pct,gpu
+nb3_referring,gemini-nano-banana-3,375,375,367,0,0,8,75.7,18.35,0.1,
+astra_polygon,gpt-6.2-astra,375,375,375,0,0,0,8.43,17.32,0.0,
+argon_polygon,gemini-4-argon,375,375,375,0,0,0,41.31,24.8,0.0,
+sam3_text,facebook/sam3,375,375,84,291,0,0,0.94,,0.0,NVIDIA L4
+molmo3_mask,allenai/Molmo3-8B,375,375,222,153,0,0,1.34,,0.0,NVIDIA L40S (max_crops 24)

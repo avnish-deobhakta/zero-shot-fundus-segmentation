@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "007-5279-300",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 19.59,
+ "text": "{\"instances\":[{\"polygon\":[1053,377,1058,377,1060,382,1058,388,1057,395,1052,396,1049,392,1050,384],\"confidence\":0.93},{\"polygon\":[1051,397,1056,396,1058,399,1055,404,1050,405,1048,402],\"confidence\":0.85},{\"polygon\":[1064,406,1069,406,1070,409,1067,411,1063,410],\"confidence\":0.51},{\"polygon\":[1071,409,1075,409,1077,413,1074,415,1070,413],\"confidence\":0.6},{\"polygon\":[1070,420,1075,419,1076,423,1073,426,1069,424],\"confidence\":0.66},{\"polygon\":[1045,425,1050,425,1051,429,1047,433,1043,431,1043,428],\"confidence\":0.79},{\"polygon\":[898,480,902,479,905,482,902,485,899,484],\"confidence\":0.47},{\"polygon\":[876,489,880,487,882,490,879,493,876,492],\"confidence\":0.41},{\"polygon\":[878,496,883,494,885,497,882,500,879,500],\"confidence\":0.45},{\"polygon\":[880,502,884,501,887,505,884,507,880,505],\"confidence\":0.54},{\"polygon\":[886,507,891,506,895,510,897,514,900,516,900,520,896,523,892,522,890,518,890,514,886,512],\"confidence\":0.96},{\"polygon\":[897,528,901,526,903,530,900,535,897,534],\"confidence\":0.6},{\"polygon\":[1242,572,1248,569,1251,565,1258,563,1257,569,1259,572,1255,575,1249,576,1245,579,1241,578],\"confidence\":0.94},{\"polygon\":[1235,577,1239,576,1240,579,1236,581,1234,580],\"confidence\":0.52},{\"polygon\":[1225,578,1228,577,1230,579,1228,581,1225,581],\"confidence\":0.4},{\"polygon\":[1029,697,1033,693,1036,694,1036,697,1039,698,1036,701,1032,703,1028,702],\"confidence\":0.9},{\"polygon\":[1171,751,1177,748,1182,749,1184,752,1180,754,1176,754,1173,758,1170,756],\"confidence\":0.72},{\"polygon\":[978,758,981,756,984,759,982,763,978,762],\"confidence\":0.49},{\"polygon\":[972,776,976,774,978,777,977,781,973,782,970,779],\"confidence\":0.76},{\"polygon\":[958,784,961,782,966,783,967,786,962,789,958,788],\"confidence\":0.79},{\"polygon\":[971,783,975,782,978,785,975,789,971,788],\"confidence\":0.65},{\"polygon\":[972,795,976,792,978,796,976,801,972,802,970,799],\"confidence\":0.78},{\"polygon\":[974,801,978,801,979,805,982,808,980,812,976,814,975,810,972,807],\"confidence\":0.9},{\"polygon\":[966,807,970,804,973,808,973,812,976,815,973,819,970,821,967,818,968,814,965,811],\"confidence\":0.9},{\"polygon\":[965,820,969,819,970,822,966,826,962,827,962,824],\"confidence\":0.69},{\"polygon\":[953,832,957,829,961,830,961,834,957,838,953,837],\"confidence\":0.75},{\"polygon\":[952,846,956,844,959,847,958,851,955,855,952,855,951,851],\"confidence\":0.87},{\"polygon\":[1224,787,1229,785,1232,787,1230,790,1225,792,1223,790],\"confidence\":0.44}]}",
+ "error": "",
+ "tok_in": 3548,
+ "tok_out": 1026,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.069424,
+ "status": "ok",
+ "n_instances": 28
+}

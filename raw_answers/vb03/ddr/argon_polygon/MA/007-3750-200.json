@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-3750-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 34.62,
+ "text": "{\"instances\": [{\"polygon\": [593, 519, 588, 523, 588, 530, 593, 533, 598, 530, 598, 523], \"confidence\": 0.92}, {\"polygon\": [595, 556, 590, 560, 590, 567, 595, 570, 600, 567, 600, 560], \"confidence\": 0.9}, {\"polygon\": [539, 586, 534, 590, 534, 597, 539, 600, 544, 597, 544, 590], \"confidence\": 0.85}, {\"polygon\": [501, 569, 496, 573, 496, 580, 501, 583, 506, 580, 506, 573], \"confidence\": 0.82}, {\"polygon\": [460, 542, 455, 546, 455, 553, 460, 556, 465, 553, 465, 546], \"confidence\": 0.72}, {\"polygon\": [488, 541, 483, 545, 483, 552, 488, 555, 493, 552, 493, 545], \"confidence\": 0.68}, {\"polygon\": [621, 529, 616, 533, 616, 540, 621, 543, 626, 540, 626, 533], \"confidence\": 0.64}, {\"polygon\": [447, 555, 442, 559, 442, 566, 447, 569, 452, 566, 452, 559], \"confidence\": 0.6}, {\"polygon\": [580, 259, 574, 263, 574, 271, 580, 275, 586, 271, 586, 263], \"confidence\": 0.55}, {\"polygon\": [557, 301, 550, 307, 550, 318, 557, 323, 564, 318, 564, 307], \"confidence\": 0.48}, {\"polygon\": [619, 581, 611, 588, 610, 601, 618, 607, 627, 600, 627, 587], \"confidence\": 0.42}]}",
+ "error": "",
+ "tok_in": 1299,
+ "tok_out": 2317,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.051536,
+ "status": "ok",
+ "n_instances": 11
+}

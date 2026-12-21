@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "20170517171357632",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 10.5,
+ "text": "{\"instances\":[{\"polygon\":[744,168,747,166,750,167,753,170,751,173,748,174,745,172],\"confidence\":0.81},{\"polygon\":[659,260,662,257,665,256,667,258,667,260,670,262,668,265,664,266,660,264],\"confidence\":0.95},{\"polygon\":[653,263,655,262,657,263,656,265,653,265],\"confidence\":0.48},{\"polygon\":[905,212,910,210,912,212,911,216,908,219,905,218,904,215],\"confidence\":0.77},{\"polygon\":[899,221,902,217,905,217,907,220,909,222,908,226,905,229,902,229,899,226,898,224],\"confidence\":0.86},{\"polygon\":[847,256,850,255,853,258,851,260,848,260,845,258],\"confidence\":0.48},{\"polygon\":[1045,202,1049,198,1053,199,1054,202,1051,205,1047,205],\"confidence\":0.72},{\"polygon\":[1062,195,1066,193,1069,195,1068,198,1065,199,1062,198],\"confidence\":0.6},{\"polygon\":[1036,220,1039,216,1043,215,1045,218,1042,221,1038,222],\"confidence\":0.61},{\"polygon\":[461,673,464,672,467,674,466,677,463,678,461,676],\"confidence\":0.75},{\"polygon\":[1489,809,1492,807,1495,807,1495,810,1492,813,1489,812],\"confidence\":0.44},{\"polygon\":[421,811,425,809,427,811,425,814,422,815,420,814],\"confidence\":0.45}]}",
+ "error": "",
+ "tok_in": 3548,
+ "tok_out": 453,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.046504,
+ "status": "ok",
+ "n_instances": 12
+}

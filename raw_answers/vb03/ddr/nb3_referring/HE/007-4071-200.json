@@ -1,0 +1,18 @@
+{
+ "arm": "nb3_referring",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "007-4071-200",
+ "model": "gemini-nano-banana-3",
+ "effort": "high",
+ "latency_s": 100.67,
+ "text": "",
+ "error": "",
+ "tok_in": 1195,
+ "tok_out": 16720,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"every retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel) in this retinal fundus photograph\" are filled with solid white and the rest of the image is filled with solid black.",
+ "cost_usd": 0.05,
+ "status": "ok"
+}

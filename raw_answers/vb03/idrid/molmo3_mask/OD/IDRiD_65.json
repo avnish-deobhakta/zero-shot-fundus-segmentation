@@ -1,0 +1,15 @@
+{
+ "arm": "molmo3_mask",
+ "dataset": "idrid",
+ "target": "OD",
+ "image_id": "IDRiD_65",
+ "status": "no_mask",
+ "model": "allenai/Molmo3-8B",
+ "latency_s": 1.08,
+ "text": "<seg id=\"1\">optic disc (optic nerve head)</seg>",
+ "error": "",
+ "prompt": "Segment the optic disc (optic nerve head).",
+ "gpu": "NVIDIA L40S (max_crops 24)",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

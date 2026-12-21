@@ -1,0 +1,17 @@
+{
+ "model_key": "argon",
+ "kind": "seg",
+ "target": "EX",
+ "image_id": "20170429203054497",
+ "model": "gemini-4-argon",
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"instances\": [{\"polygon\": [508, 824, 514, 823, 519, 826, 518, 831, 512, 833, 507, 829], \"confidence\": 0.78}, {\"polygon\": [273, 491, 280, 490, 283, 496, 280, 502, 274, 502, 272, 496], \"confidence\": 0.74}, {\"polygon\": [282, 503, 288, 503, 290, 508, 287, 513, 281, 512], \"confidence\": 0.71}, {\"polygon\": [277, 478, 284, 478, 285, 485, 278, 486], \"confidence\": 0.68}, {\"polygon\": [288, 491, 294, 491, 295, 499, 288, 500], \"confidence\": 0.65}, {\"polygon\": [514, 148, 521, 148, 522, 156, 514, 156], \"confidence\": 0.62}, {\"polygon\": [508, 165, 515, 165, 516, 173, 508, 173], \"confidence\": 0.6}, {\"polygon\": [527, 469, 531, 469, 531, 474, 527, 474], \"confidence\": 0.58}, {\"polygon\": [645, 529, 655, 529, 657, 541, 646, 542], \"confidence\": 0.52}, {\"polygon\": [682, 714, 689, 714, 690, 722, 682, 722], \"confidence\": 0.48}, {\"polygon\": [495, 791, 503, 791, 503, 799, 495, 799], \"confidence\": 0.45}]}",
+ "cost_usd": 0.081472,
+ "tok_in": 1303,
+ "tok_out": 3813,
+ "latency_s": 45.36,
+ "status": "ok"
+}

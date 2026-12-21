@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-4560-200",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 13.77,
+ "text": "{\"instances\":[{\"polygon\":[1155,294,1158,292,1162,294,1163,297,1161,299,1157,299,1155,297],\"confidence\":0.73},{\"polygon\":[1155,304,1158,301,1162,302,1164,305,1163,309,1160,311,1156,309],\"confidence\":0.77},{\"polygon\":[1118,362,1121,360,1124,362,1125,365,1123,368,1120,369,1118,366],\"confidence\":0.77},{\"polygon\":[1110,425,1112,422,1115,423,1116,426,1114,429,1111,428],\"confidence\":0.85},{\"polygon\":[928,538,932,536,936,536,939,539,937,542,933,543,929,541],\"confidence\":0.81},{\"polygon\":[1471,433,1474,431,1478,432,1480,435,1479,439,1475,441,1472,439],\"confidence\":0.79},{\"polygon\":[1509,419,1511,417,1514,418,1515,421,1513,424,1510,423],\"confidence\":0.52},{\"polygon\":[1510,436,1513,434,1516,435,1517,438,1515,441,1512,441,1510,439],\"confidence\":0.69},{\"polygon\":[1589,495,1591,492,1594,493,1596,496,1595,499,1592,500,1590,498],\"confidence\":0.61},{\"polygon\":[1328,557,1331,554,1335,554,1338,557,1337,560,1333,562,1329,560],\"confidence\":0.77},{\"polygon\":[1321,570,1324,567,1328,568,1330,571,1328,576,1325,579,1322,576],\"confidence\":0.78},{\"polygon\":[1330,571,1333,569,1336,571,1336,574,1333,576,1330,574],\"confidence\":0.56},{\"polygon\":[1520,655,1523,652,1527,652,1530,655,1530,660,1526,662,1522,661,1520,658],\"confidence\":0.82},{\"polygon\":[1502,697,1505,695,1508,697,1509,700,1507,703,1504,703,1502,701],\"confidence\":0.53},{\"polygon\":[1564,703,1567,701,1570,702,1571,706,1569,708,1566,708],\"confidence\":0.55},{\"polygon\":[1558,1049,1561,1046,1565,1046,1568,1049,1567,1053,1564,1056,1560,1055,1558,1052],\"confidence\":0.84},{\"polygon\":[1411,1083,1415,1079,1419,1079,1423,1082,1422,1087,1418,1091,1413,1091,1410,1088],\"confidence\":0.67}]}",
+ "error": "",
+ "tok_in": 3544,
+ "tok_out": 748,
+ "in_w": 2048,
+ "in_h": 1369,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. The image is 2048 px wide and 1369 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.058272,
+ "status": "ok",
+ "n_instances": 17
+}

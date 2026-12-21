@@ -1,0 +1,7 @@
+row,view,image_id,shown_as,rule,window_x0,window_y0,window_side,nb3_drew,astra_drew,argon_drew
+1,whole,20170427190008061,Chosen by the rule,eligible photograph with the largest bright area marked by the least-marking system,1001,478,478,"MA, EX, SE",EX,"MA, HE, EX"
+2,zoomonly,20170427190008061,Chosen by the rule,eligible photograph with the largest bright area marked by the least-marking system,1001,478,478,"MA, EX, SE",EX,"MA, HE, EX"
+3,whole,20170418100259938,First by file name,eligible photograph number 1 in file-name order,639,230,538,SE,EX,"MA, HE, EX"
+4,zoomonly,20170418100259938,First by file name,eligible photograph number 1 in file-name order,639,230,538,SE,EX,"MA, HE, EX"
+5,whole,20170426134053910,Second by file name,eligible photograph number 2 in file-name order,1002,413,478,"MA, EX, SE",EX,"MA, HE, EX"
+6,zoomonly,20170426134053910,Second by file name,eligible photograph number 2 in file-name order,1002,413,478,"MA, EX, SE",EX,"MA, HE, EX"

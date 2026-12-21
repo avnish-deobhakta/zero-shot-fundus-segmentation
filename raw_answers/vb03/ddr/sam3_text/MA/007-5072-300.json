@@ -1,0 +1,15 @@
+{
+ "arm": "sam3_text",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-5072-300",
+ "status": "no_mask",
+ "model": "facebook/sam3",
+ "latency_s": 0.92,
+ "text": "0 instances",
+ "error": "",
+ "prompt": "retinal microaneurysm",
+ "gpu": "NVIDIA L4",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

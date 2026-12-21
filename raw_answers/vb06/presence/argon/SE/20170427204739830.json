@@ -1,0 +1,19 @@
+{
+ "model_key": "argon",
+ "kind": "presence",
+ "target": "SE",
+ "image_id": "20170427204739830",
+ "model": "gemini-4-argon",
+ "prompt": "Does this retinal fundus photograph show at least one \"soft exudate (cotton wool spot: pale fluffy white patch with blurred edges)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"present\": false, \"probability\": 0.01}",
+ "cost_usd": 0.012968,
+ "tok_in": 1192,
+ "tok_out": 410,
+ "latency_s": 10.82,
+ "status": "ok",
+ "present": false,
+ "probability": 0.01
+}

@@ -1,0 +1,15 @@
+{
+ "arm": "molmo3_mask",
+ "dataset": "ddr",
+ "target": "SE",
+ "image_id": "007-3494-200",
+ "status": "ok",
+ "model": "allenai/Molmo3-8B",
+ "latency_s": 1.54,
+ "text": "<seg id=\"1\">soft exudate (cotton wool spot: pale fluffy white patch with blurred edges)</seg>",
+ "error": "",
+ "prompt": "Segment every soft exudate (cotton wool spot: pale fluffy white patch with blurred edges).",
+ "gpu": "NVIDIA L40S (max_crops 24)",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

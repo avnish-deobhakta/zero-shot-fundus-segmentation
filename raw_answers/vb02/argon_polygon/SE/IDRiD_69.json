@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "SE",
+ "image_id": 69,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 30.54,
+ "text": "{\"instances\": [{\"polygon\": [495, 11, 513, 8, 526, 20, 531, 41, 522, 69, 513, 84, 501, 79, 494, 57, 491, 31], \"confidence\": 0.95}, {\"polygon\": [578, 909, 591, 916, 596, 931, 590, 951, 579, 963, 568, 956, 566, 936, 571, 918], \"confidence\": 0.93}, {\"polygon\": [503, 978, 523, 977, 548, 983, 569, 992, 569, 999, 518, 999, 503, 989], \"confidence\": 0.9}, {\"polygon\": [445, 361, 456, 363, 464, 376, 465, 396, 455, 408, 444, 404, 439, 386], \"confidence\": 0.75}, {\"polygon\": [577, 695, 594, 702, 604, 723, 598, 745, 580, 753, 568, 738, 568, 713], \"confidence\": 0.6}]}",
+ "error": "",
+ "tok_in": 1332,
+ "tok_out": 1656,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"soft exudate (cotton wool spot: pale fluffy white patch with blurred edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.038448,
+ "status": "ok",
+ "n_instances": 5
+}

@@ -1,0 +1,17 @@
+{
+ "arm": "nb3_semantic",
+ "target": "ALL",
+ "image_id": 55,
+ "model": "gemini-nano-banana-3",
+ "effort": "high",
+ "latency_s": 44.14,
+ "text": "",
+ "error": "BadRequestError: Error code: 400 - {'error': {'message': 'The input token count exceeds the maximum number of tokens allowed (131072); input token count: 300305.', 'code': 'invalid_request'}}",
+ "tok_in": null,
+ "tok_out": null,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "[TASK: SEMANTIC_SEGMENTATION] Generate a semantic segmentation map of this retinal fundus photograph where each pixel is assigned one of the following RGB colors, and fill all other pixels with solid black RGB(0, 0, 0) (do not use any unlisted color):\noptic disc (optic nerve head): RGB(0, 0, 255)\nmicroaneurysm (tiny round red dot): RGB(0, 255, 0)\nretinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel): RGB(255, 0, 255)\nhard exudate (small bright yellow-white deposit with sharp edges): RGB(255, 255, 0)\nsoft exudate (cotton wool spot: pale fluffy white patch with blurred edges): RGB(0, 255, 255)\nsegmentation background: RGB(0, 0, 0)",
+ "status": "error",
+ "cost_usd": 0.0
+}

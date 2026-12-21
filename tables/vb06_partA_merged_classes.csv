@@ -1,0 +1,7 @@
+model,merged_class,n_free_of_class,drew_either_type,rate,ci_lo,ci_hi,said_yes_to_either,n_with_presence_answers,per_type_counts
+Nano Banana 3,red,1,0,0.0,0.0,0.7934567085261071,0,1,MA 23/29; HE 5/11
+Nano Banana 3,bright,12,8,0.6666666666666666,0.3906175873976139,0.8618821601026385,6,12,EX 5/14; SE 36/46
+GPT-6.2 Astra,red,1,0,0.0,0.0,0.7934567085261071,0,1,MA 25/30; HE 9/11
+GPT-6.2 Astra,bright,16,13,0.8125,0.5699064013154177,0.9340852122641324,10,16,EX 12/16; SE 19/49
+Gemini 4 Argon,red,1,1,1.0,0.20654329147389294,1.0,0,1,MA 30/30; HE 11/11
+Gemini 4 Argon,bright,16,12,0.75,0.5050123107060135,0.8981809801576265,7,16,EX 12/16; SE 17/49

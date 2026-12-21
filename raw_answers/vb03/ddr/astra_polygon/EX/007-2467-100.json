@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "007-2467-100",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 7.65,
+ "text": "{\"instances\":[{\"polygon\":[1735,604,1738,600,1743,601,1746,605,1747,609,1751,614,1751,619,1747,621,1742,619,1739,615,1737,611],\"confidence\":0.51},{\"polygon\":[803,342,805,340,808,342,808,345,805,347,803,345],\"confidence\":0.37},{\"polygon\":[810,347,812,343,815,344,815,348,813,351,811,350],\"confidence\":0.4},{\"polygon\":[821,345,823,345,824,348,822,350,820,348],\"confidence\":0.31},{\"polygon\":[569,435,571,433,573,434,574,437,572,439,570,438],\"confidence\":0.38}]}",
+ "error": "",
+ "tok_in": 3932,
+ "tok_out": 200,
+ "in_w": 2048,
+ "in_h": 1536,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1536 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.039456,
+ "status": "ok",
+ "n_instances": 5
+}

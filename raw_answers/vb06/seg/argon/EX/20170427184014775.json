@@ -1,0 +1,17 @@
+{
+ "model_key": "argon",
+ "kind": "seg",
+ "target": "EX",
+ "image_id": "20170427184014775",
+ "model": "gemini-4-argon",
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"instances\": [{\"polygon\": [436, 871, 441, 871, 442, 875, 440, 878, 435, 877], \"confidence\": 0.85}, {\"polygon\": [446, 903, 451, 903, 452, 907, 448, 910, 445, 907], \"confidence\": 0.8}, {\"polygon\": [382, 716, 386, 716, 388, 721, 386, 725, 381, 724], \"confidence\": 0.75}, {\"polygon\": [449, 862, 453, 862, 454, 866, 451, 868, 449, 866], \"confidence\": 0.65}, {\"polygon\": [439, 728, 444, 729, 444, 735, 439, 735], \"confidence\": 0.55}, {\"polygon\": [764, 417, 769, 417, 770, 422, 765, 423], \"confidence\": 0.5}, {\"polygon\": [403, 903, 408, 903, 408, 909, 403, 909], \"confidence\": 0.45}]}",
+ "cost_usd": 0.046712,
+ "tok_in": 1303,
+ "tok_out": 2075,
+ "latency_s": 32.64,
+ "status": "ok"
+}

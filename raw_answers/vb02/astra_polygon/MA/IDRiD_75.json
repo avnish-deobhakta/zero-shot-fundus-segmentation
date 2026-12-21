@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "MA",
+ "image_id": 75,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 16.91,
+ "text": "{\"instances\":[{\"polygon\":[678,82,683,81,686,84,685,89,681,91,678,88],\"confidence\":0.51},{\"polygon\":[685,174,690,173,694,177,694,182,690,184,686,181],\"confidence\":0.55},{\"polygon\":[470,236,475,235,480,238,480,242,476,245,471,243],\"confidence\":0.67},{\"polygon\":[923,244,929,243,933,247,932,252,927,255,922,252,921,248],\"confidence\":0.55},{\"polygon\":[722,269,726,267,730,269,730,273,726,277,722,275],\"confidence\":0.41},{\"polygon\":[962,290,967,290,969,293,967,297,963,296,961,293],\"confidence\":0.44},{\"polygon\":[522,354,526,353,529,356,529,361,525,363,522,360],\"confidence\":0.46},{\"polygon\":[662,487,667,486,671,490,670,495,666,497,662,494],\"confidence\":0.58},{\"polygon\":[584,576,589,575,592,579,591,584,587,586,584,582],\"confidence\":0.73},{\"polygon\":[525,638,530,636,535,639,536,645,532,650,526,649,523,645],\"confidence\":0.56},{\"polygon\":[1167,646,1171,645,1174,648,1173,652,1169,654,1167,651],\"confidence\":0.47},{\"polygon\":[1134,681,1138,680,1141,683,1140,686,1137,688,1134,686],\"confidence\":0.66},{\"polygon\":[1198,673,1203,672,1206,674,1205,678,1201,679,1198,677],\"confidence\":0.4},{\"polygon\":[381,740,385,739,388,742,387,747,383,749,380,745],\"confidence\":0.53},{\"polygon\":[596,787,600,786,603,789,602,794,598,795,595,792],\"confidence\":0.42},{\"polygon\":[359,961,364,959,369,962,369,967,365,971,361,970,359,966],\"confidence\":0.6},{\"polygon\":[809,1057,813,1056,816,1059,815,1063,811,1064,808,1061],\"confidence\":0.46},{\"polygon\":[1513,1128,1518,1127,1522,1130,1521,1135,1517,1138,1513,1135],\"confidence\":0.47},{\"polygon\":[1500,1138,1504,1136,1507,1139,1506,1144,1502,1146,1499,1143],\"confidence\":0.4},{\"polygon\":[640,1256,645,1254,650,1257,649,1262,645,1265,640,1262],\"confidence\":0.42}]}",
+ "error": "",
+ "tok_in": 3544,
+ "tok_out": 719,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.057112,
+ "status": "ok",
+ "n_instances": 20
+}

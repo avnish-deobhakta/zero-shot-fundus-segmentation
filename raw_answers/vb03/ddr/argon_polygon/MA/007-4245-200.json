@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-4245-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 38.17,
+ "text": "{\"instances\": [{\"polygon\": [502, 639, 502, 642, 504, 643, 506, 642, 507, 640, 505, 638], \"confidence\": 0.95}, {\"polygon\": [673, 773, 673, 776, 675, 778, 678, 777, 679, 774, 677, 771, 674, 771], \"confidence\": 0.94}, {\"polygon\": [688, 573, 688, 576, 690, 577, 692, 576, 692, 573, 690, 571], \"confidence\": 0.92}, {\"polygon\": [492, 920, 492, 924, 494, 926, 496, 924, 496, 920, 494, 919], \"confidence\": 0.65}, {\"polygon\": [594, 526, 594, 530, 598, 530, 598, 526], \"confidence\": 0.5}]}",
+ "error": "",
+ "tok_in": 1299,
+ "tok_out": 2232,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.049836,
+ "status": "ok",
+ "n_instances": 5
+}

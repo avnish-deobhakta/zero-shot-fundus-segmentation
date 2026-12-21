@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "EX",
+ "image_id": 73,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 20.32,
+ "text": "{\"instances\":[{\"polygon\":[801,443,805,440,810,441,814,444,816,449,816,454,811,453,807,451,803,448],\"confidence\":0.98},{\"polygon\":[761,403,765,403,768,407,769,413,766,415,762,411],\"confidence\":0.67},{\"polygon\":[764,478,768,474,773,474,777,478,778,482,773,484,770,482,766,485,763,483],\"confidence\":0.84},{\"polygon\":[807,468,811,468,815,472,814,476,810,476,807,473],\"confidence\":0.51},{\"polygon\":[813,481,817,480,820,483,819,487,815,487],\"confidence\":0.47},{\"polygon\":[805,505,809,502,813,505,814,511,811,515,806,512],\"confidence\":0.72},{\"polygon\":[814,517,818,516,822,521,823,526,819,525,815,522],\"confidence\":0.55},{\"polygon\":[824,533,829,530,833,532,835,536,832,541,827,540,824,537],\"confidence\":0.79},{\"polygon\":[1008,698,1013,699,1018,704,1021,711,1018,713,1013,709,1010,704],\"confidence\":0.76},{\"polygon\":[829,703,833,700,837,702,836,707,832,712,829,711],\"confidence\":0.46},{\"polygon\":[780,880,785,875,790,875,791,880,788,887,783,890,779,887],\"confidence\":0.84},{\"polygon\":[803,917,808,915,813,916,816,920,813,925,808,925,804,923],\"confidence\":0.69},{\"polygon\":[614,901,617,896,622,895,625,899,623,906,618,911,615,908],\"confidence\":0.7},{\"polygon\":[651,930,656,928,660,929,663,934,659,938,655,937],\"confidence\":0.76},{\"polygon\":[598,970,606,966,615,966,625,962,630,965,631,972,626,979,617,982,609,987,602,984,598,978],\"confidence\":0.65}]}",
+ "error": "",
+ "tok_in": 3548,
+ "tok_out": 560,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.050784,
+ "status": "ok",
+ "n_instances": 15
+}

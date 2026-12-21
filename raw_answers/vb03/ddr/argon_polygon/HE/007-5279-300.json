@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "007-5279-300",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 60.78,
+ "text": "{\"instances\": [{\"polygon\": [392, 397, 395, 399, 396, 402, 394, 405, 390, 405, 388, 402, 389, 399], \"confidence\": 0.9}, {\"polygon\": [456, 251, 459, 253, 459, 257, 456, 259, 453, 257, 453, 253], \"confidence\": 0.88}, {\"polygon\": [331, 528, 334, 530, 334, 534, 331, 536, 328, 534, 328, 530], \"confidence\": 0.85}, {\"polygon\": [574, 803, 577, 805, 577, 809, 574, 811, 571, 809, 571, 805], \"confidence\": 0.8}, {\"polygon\": [374, 380, 377, 382, 377, 386, 374, 388, 371, 386, 371, 382], \"confidence\": 0.72}, {\"polygon\": [321, 511, 323, 512, 323, 516, 321, 517, 319, 516, 319, 512], \"confidence\": 0.68}, {\"polygon\": [352, 273, 355, 275, 355, 278, 352, 280, 350, 278, 350, 275], \"confidence\": 0.65}, {\"polygon\": [581, 795, 584, 797, 584, 801, 581, 803, 578, 801, 578, 797], \"confidence\": 0.6}, {\"polygon\": [489, 414, 492, 416, 492, 420, 489, 422, 486, 420, 486, 416], \"confidence\": 0.55}, {\"polygon\": [351, 783, 355, 785, 355, 791, 351, 793, 347, 791, 347, 785], \"confidence\": 0.5}]}",
+ "error": "",
+ "tok_in": 1309,
+ "tok_out": 4085,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.086936,
+ "status": "ok",
+ "n_instances": 10
+}

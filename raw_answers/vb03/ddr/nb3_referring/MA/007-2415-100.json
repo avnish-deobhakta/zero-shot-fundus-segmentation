@@ -1,0 +1,18 @@
+{
+ "arm": "nb3_referring",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-2415-100",
+ "model": "gemini-nano-banana-3",
+ "effort": "high",
+ "latency_s": 55.73,
+ "text": "",
+ "error": "",
+ "tok_in": 1186,
+ "tok_out": 9623,
+ "in_w": 2048,
+ "in_h": 1536,
+ "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"every microaneurysm (tiny round red dot) in this retinal fundus photograph\" are filled with solid white and the rest of the image is filled with solid black.",
+ "cost_usd": 0.05,
+ "status": "ok"
+}

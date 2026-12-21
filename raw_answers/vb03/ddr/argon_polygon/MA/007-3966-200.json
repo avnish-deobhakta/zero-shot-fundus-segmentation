@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-3966-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 51.74,
+ "text": "{\"instances\": [{\"polygon\": [245, 562, 243, 566, 245, 571, 251, 571, 253, 566, 251, 562], \"confidence\": 0.65}, {\"polygon\": [484, 171, 482, 175, 484, 179, 489, 179, 491, 175, 489, 171], \"confidence\": 0.6}, {\"polygon\": [190, 480, 188, 485, 190, 490, 197, 490, 199, 485, 197, 480], \"confidence\": 0.55}, {\"polygon\": [220, 263, 218, 267, 220, 271, 226, 271, 228, 267, 226, 263], \"confidence\": 0.5}, {\"polygon\": [159, 255, 157, 259, 159, 263, 165, 263, 167, 259, 165, 255], \"confidence\": 0.45}, {\"polygon\": [428, 365, 426, 369, 428, 373, 434, 373, 436, 369, 434, 365], \"confidence\": 0.4}, {\"polygon\": [345, 641, 343, 645, 345, 649, 351, 649, 353, 645, 351, 641], \"confidence\": 0.35}]}",
+ "error": "",
+ "tok_in": 1308,
+ "tok_out": 3253,
+ "in_w": 1380,
+ "in_h": 1382,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.070292,
+ "status": "ok",
+ "n_instances": 7
+}

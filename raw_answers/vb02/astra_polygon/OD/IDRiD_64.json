@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "OD",
+ "image_id": 64,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 12.06,
+ "text": "{\"instances\":[{\"polygon\":[501,539,521,537,542,538,562,543,581,552,597,564,612,580,625,598,635,620,643,645,648,670,650,696,650,718,647,739,640,763,631,784,620,803,605,820,590,832,571,843,551,850,530,854,511,852,491,846,474,836,457,822,443,804,430,783,419,761,411,738,405,713,401,690,401,666,405,643,411,622,420,602,432,584,447,568,463,555,482,545],\"confidence\":0.98}]}",
+ "error": "",
+ "tok_in": 3541,
+ "tok_out": 181,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"optic disc (optic nerve head)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.035568,
+ "status": "ok",
+ "n_instances": 1
+}

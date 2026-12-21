@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "MA",
+ "image_id": 60,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 40.03,
+ "text": "{\"instances\": [{\"polygon\": [655, 763, 660, 765, 661, 771, 656, 773, 653, 769], \"confidence\": 0.92}, {\"polygon\": [666, 393, 670, 395, 669, 400, 665, 399], \"confidence\": 0.91}, {\"polygon\": [606, 671, 611, 673, 610, 679, 605, 677], \"confidence\": 0.9}, {\"polygon\": [484, 323, 488, 325, 487, 330, 483, 328], \"confidence\": 0.89}, {\"polygon\": [410, 770, 415, 772, 414, 778, 409, 776], \"confidence\": 0.88}, {\"polygon\": [615, 564, 619, 566, 618, 571, 614, 569], \"confidence\": 0.86}, {\"polygon\": [617, 756, 622, 758, 621, 764, 616, 762], \"confidence\": 0.82}, {\"polygon\": [670, 751, 675, 754, 673, 759, 668, 757], \"confidence\": 0.8}, {\"polygon\": [395, 949, 402, 952, 400, 959, 393, 956], \"confidence\": 0.76}, {\"polygon\": [646, 687, 651, 690, 650, 695, 645, 693], \"confidence\": 0.72}, {\"polygon\": [592, 582, 597, 584, 596, 589, 591, 587], \"confidence\": 0.68}, {\"polygon\": [558, 791, 563, 794, 562, 799, 557, 797], \"confidence\": 0.65}, {\"polygon\": [631, 395, 636, 397, 635, 402, 630, 400], \"confidence\": 0.6}, {\"polygon\": [529, 440, 534, 442, 533, 447, 528, 445], \"confidence\": 0.55}]}",
+ "error": "",
+ "tok_in": 1326,
+ "tok_out": 2523,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.055764,
+ "status": "ok",
+ "n_instances": 14
+}

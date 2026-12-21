@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "MA",
+ "image_id": 73,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 13.24,
+ "text": "{\"instances\":[{\"polygon\":[712,245,715,243,718,244,720,247,718,250,714,250,712,248],\"confidence\":0.48},{\"polygon\":[874,296,879,295,883,298,884,303,881,308,876,307,873,303],\"confidence\":0.71},{\"polygon\":[840,321,843,319,847,321,848,325,845,328,841,327,839,324],\"confidence\":0.49},{\"polygon\":[876,349,879,347,882,349,883,353,880,355,877,354],\"confidence\":0.49},{\"polygon\":[1107,350,1110,348,1114,350,1116,353,1114,356,1110,355,1108,353],\"confidence\":0.77},{\"polygon\":[722,389,726,388,729,391,728,397,725,400,722,397,721,393],\"confidence\":0.78},{\"polygon\":[734,464,738,462,742,465,743,469,741,473,737,473,734,470],\"confidence\":0.46},{\"polygon\":[750,497,754,495,758,498,760,503,757,507,752,508,749,504],\"confidence\":0.88},{\"polygon\":[1221,464,1226,463,1232,466,1235,470,1232,475,1226,476,1221,472],\"confidence\":0.65},{\"polygon\":[747,766,751,763,756,764,757,768,754,772,749,775,746,773],\"confidence\":0.51},{\"polygon\":[620,840,624,839,628,842,628,846,625,850,621,848,619,845],\"confidence\":0.58},{\"polygon\":[1474,1204,1478,1201,1481,1202,1482,1205,1479,1209,1475,1210,1473,1208],\"confidence\":0.66}]}",
+ "error": "",
+ "tok_in": 3544,
+ "tok_out": 469,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.047112,
+ "status": "ok",
+ "n_instances": 12
+}

@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-7018-400",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 35.17,
+ "text": "{\"instances\": [{\"polygon\": [331, 402, 329, 405, 330, 408, 332, 409, 334, 406, 333, 403], \"confidence\": 0.92}, {\"polygon\": [317, 409, 315, 411, 316, 415, 319, 415, 320, 412, 319, 409], \"confidence\": 0.9}, {\"polygon\": [320, 446, 318, 449, 319, 452, 322, 452, 323, 449, 322, 446], \"confidence\": 0.89}, {\"polygon\": [329, 453, 327, 456, 328, 459, 331, 459, 332, 456, 331, 453], \"confidence\": 0.88}, {\"polygon\": [269, 444, 266, 448, 267, 453, 271, 454, 273, 449, 272, 445], \"confidence\": 0.85}, {\"polygon\": [473, 267, 471, 270, 472, 274, 475, 274, 476, 270, 475, 267], \"confidence\": 0.84}, {\"polygon\": [315, 510, 313, 513, 314, 516, 317, 516, 318, 513, 317, 510], \"confidence\": 0.82}, {\"polygon\": [643, 130, 640, 133, 641, 138, 645, 138, 646, 134, 645, 130], \"confidence\": 0.8}, {\"polygon\": [342, 616, 340, 619, 341, 622, 343, 622, 344, 619], \"confidence\": 0.78}, {\"polygon\": [356, 619, 354, 622, 355, 625, 358, 625, 359, 622, 358, 619], \"confidence\": 0.77}, {\"polygon\": [497, 302, 495, 305, 496, 309, 499, 309, 500, 305, 499, 302], \"confidence\": 0.75}, {\"polygon\": [260, 563, 258, 566, 259, 570, 262, 570, 263, 566, 262, 563], \"confidence\": 0.74}, {\"polygon\": [602, 764, 600, 767, 601, 770, 604, 770, 605, 767, 604, 764], \"confidence\": 0.7}, {\"polygon\": [419, 411, 417, 414, 418, 417, 420, 417, 421, 414], \"confidence\": 0.65}, {\"polygon\": [439, 591, 437, 594, 438, 597, 441, 597, 442, 594, 441, 591], \"confidence\": 0.62}]}",
+ "error": "",
+ "tok_in": 1299,
+ "tok_out": 2651,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.058216,
+ "status": "ok",
+ "n_instances": 15
+}

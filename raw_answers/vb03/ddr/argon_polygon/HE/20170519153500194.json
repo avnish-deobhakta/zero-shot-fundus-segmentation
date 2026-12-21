@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "20170519153500194",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 34.26,
+ "text": "{\"instances\": [{\"polygon\": [572, 795, 574, 792, 577, 792, 579, 795, 579, 799, 577, 802, 574, 802, 572, 799], \"confidence\": 0.75}, {\"polygon\": [351, 400, 353, 398, 355, 398, 356, 400, 356, 403, 355, 405, 352, 404, 351, 402], \"confidence\": 0.55}, {\"polygon\": [383, 516, 387, 515, 390, 518, 389, 522, 385, 523, 383, 520], \"confidence\": 0.3}]}",
+ "error": "",
+ "tok_in": 1309,
+ "tok_out": 1950,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.044236,
+ "status": "ok",
+ "n_instances": 3
+}

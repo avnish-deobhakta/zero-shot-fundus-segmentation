@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "EX",
+ "image_id": 70,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 60.47,
+ "text": "```json\n{\"instances\": [{\"polygon\": [398, 102, 404, 104, 406, 111, 402, 118, 395, 119, 392, 113, 394, 106], \"confidence\": 0.85}, {\"polygon\": [381, 128, 387, 130, 389, 136, 384, 141, 378, 140, 376, 134], \"confidence\": 0.82}, {\"polygon\": [550, 582, 556, 585, 557, 594, 553, 603, 547, 602, 545, 592], \"confidence\": 0.8}, {\"polygon\": [514, 626, 521, 629, 523, 642, 519, 651, 511, 650, 509, 637], \"confidence\": 0.72}, {\"polygon\": [415, 229, 421, 232, 422, 241, 418, 247, 412, 245, 411, 236], \"confidence\": 0.7}, {\"polygon\": [433, 311, 442, 313, 444, 319, 438, 324, 429, 322, 427, 316], \"confidence\": 0.68}, {\"polygon\": [413, 289, 419, 291, 421, 297, 416, 302, 410, 300, 408, 294], \"confidence\": 0.65}, {\"polygon\": [577, 561, 583, 563, 585, 569, 580, 574, 574, 573, 572, 567], \"confidence\": 0.62}, {\"polygon\": [416, 115, 421, 117, 422, 122, 418, 125, 414, 124, 413, 119], \"confidence\": 0.6}, {\"polygon\": [553, 294, 559, 296, 561, 303, 556, 308, 549, 307, 548, 300], \"confidence\": 0.58}, {\"polygon\": [553, 313, 559, 315, 560, 322, 555, 327, 549, 326, 548, 319], \"confidence\": 0.56}, {\"polygon\": [544, 351, 550, 353, 552, 360, 547, 365, 540, 364, 539, 357], \"confidence\": 0.55}, {\"polygon\": [354, 238, 360, 240, 362, 247, 357, 252, 350, 251, 349, 244], \"confidence\": 0.52}, {\"polygon\": [536, 639, 542, 641, 544, 647, 539, 652, 533, 651, 531, 645], \"confidence\": 0.5}, {\"polygon\": [407, 755, 412, 757, 414, 763, 409, 768, 404, 767, 402, 761], \"confidence\": 0.48}]}\n```",
+ "error": "",
+ "tok_in": 1330,
+ "tok_out": 4466,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.09464,
+ "status": "ok",
+ "n_instances": 15
+}

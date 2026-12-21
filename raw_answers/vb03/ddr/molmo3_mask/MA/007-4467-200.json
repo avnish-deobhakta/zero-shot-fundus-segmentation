@@ -1,0 +1,15 @@
+{
+ "arm": "molmo3_mask",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-4467-200",
+ "status": "ok",
+ "model": "allenai/Molmo3-8B",
+ "latency_s": 1.31,
+ "text": "<seg id=\"1\">microaneurysm (tiny round red dot)</seg>",
+ "error": "",
+ "prompt": "Segment every microaneurysm (tiny round red dot).",
+ "gpu": "NVIDIA L40S (max_crops 24)",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

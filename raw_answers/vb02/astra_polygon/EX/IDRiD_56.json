@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "EX",
+ "image_id": 56,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 16.28,
+ "text": "{\"instances\":[{\"polygon\":[866,346,870,345,873,349,873,354,870,356,866,353],\"confidence\":0.65},{\"polygon\":[1030,406,1032,401,1036,400,1038,403,1035,409,1031,411],\"confidence\":0.76},{\"polygon\":[1041,409,1045,405,1048,406,1048,412,1044,418,1041,418,1039,414],\"confidence\":0.81},{\"polygon\":[1027,422,1031,419,1035,420,1037,425,1035,431,1031,432,1028,428],\"confidence\":0.78},{\"polygon\":[1041,423,1046,420,1049,422,1048,427,1044,430,1041,428],\"confidence\":0.71},{\"polygon\":[1057,470,1059,464,1062,460,1064,455,1067,458,1067,464,1064,469,1063,475,1060,478,1057,475],\"confidence\":0.88},{\"polygon\":[1062,478,1065,474,1068,473,1070,476,1069,481,1066,485,1063,484],\"confidence\":0.85},{\"polygon\":[1073,469,1077,465,1080,467,1079,471,1074,475,1072,473],\"confidence\":0.62},{\"polygon\":[1051,512,1053,507,1057,503,1061,504,1061,510,1058,517,1054,519,1051,517],\"confidence\":0.92},{\"polygon\":[1104,508,1107,504,1110,505,1109,512,1106,515,1103,513],\"confidence\":0.46},{\"polygon\":[1097,549,1101,544,1104,541,1107,542,1106,547,1102,552,1098,555,1096,553],\"confidence\":0.75},{\"polygon\":[1096,591,1098,585,1102,579,1107,574,1112,567,1116,566,1118,570,1118,577,1115,584,1110,589,1104,593,1098,596,1096,595],\"confidence\":0.99},{\"polygon\":[1075,585,1078,582,1081,583,1081,588,1078,591,1075,589],\"confidence\":0.42},{\"polygon\":[1454,497,1458,494,1462,497,1463,501,1459,503,1455,501],\"confidence\":0.43},{\"polygon\":[1475,476,1479,472,1484,474,1485,479,1481,483,1477,482],\"confidence\":0.48},{\"polygon\":[618,1223,621,1219,626,1219,630,1223,630,1229,626,1233,620,1232,617,1228],\"confidence\":0.72}]}",
+ "error": "",
+ "tok_in": 3548,
+ "tok_out": 715,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.056984,
+ "status": "ok",
+ "n_instances": 16
+}

@@ -1,0 +1,9 @@
+panel,code,image_id,system,types,answer,tags,note
+1,c002,20170429221856724,GPT-6.2 Astra,EX,drusen,,
+2,c001,20170427184014775,Gemini 4 Argon,EX,drusen,,
+3,c041,20170427184014775,Nano Banana 3,"EX,SE",drusen,,
+4,c003,20170429215416790,Nano Banana 3,SE,reflex,,
+5,c082,20170414080303709,Nano Banana 3,SE,structure,,
+6,c062,20170429230712355,Gemini 4 Argon,SE,reflex,,
+7,c005,20170427184207246,Gemini 4 Argon,"HE,MA",nothing,,
+8,c008,20170427204739830,Gemini 4 Argon,MA,mixed,normal structure,

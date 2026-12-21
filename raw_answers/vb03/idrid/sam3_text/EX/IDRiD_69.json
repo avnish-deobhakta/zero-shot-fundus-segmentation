@@ -1,0 +1,15 @@
+{
+ "arm": "sam3_text",
+ "dataset": "idrid",
+ "target": "EX",
+ "image_id": "IDRiD_69",
+ "status": "no_mask",
+ "model": "facebook/sam3",
+ "latency_s": 0.93,
+ "text": "0 instances",
+ "error": "",
+ "prompt": "hard exudate in retina",
+ "gpu": "NVIDIA L4",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

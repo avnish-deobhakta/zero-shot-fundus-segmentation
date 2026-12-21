@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "20170518151053908",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 42.05,
+ "text": "{\"instances\": [{\"polygon\": [260, 662, 265, 661, 267, 666, 265, 672, 260, 672, 259, 667], \"confidence\": 0.92}, {\"polygon\": [230, 453, 233, 451, 236, 454, 235, 459, 231, 459], \"confidence\": 0.9}, {\"polygon\": [332, 329, 335, 329, 337, 333, 335, 337, 332, 336], \"confidence\": 0.85}, {\"polygon\": [566, 706, 569, 704, 571, 708, 570, 712, 567, 712], \"confidence\": 0.84}, {\"polygon\": [579, 704, 584, 704, 586, 709, 584, 715, 579, 714], \"confidence\": 0.82}, {\"polygon\": [581, 333, 585, 333, 587, 337, 585, 340, 581, 339], \"confidence\": 0.8}, {\"polygon\": [570, 333, 574, 333, 576, 336, 574, 340, 570, 339], \"confidence\": 0.78}, {\"polygon\": [443, 652, 447, 652, 449, 656, 446, 659, 443, 658], \"confidence\": 0.76}, {\"polygon\": [371, 147, 376, 146, 378, 151, 376, 156, 371, 155], \"confidence\": 0.75}, {\"polygon\": [615, 389, 620, 389, 621, 393, 619, 396, 615, 395], \"confidence\": 0.72}, {\"polygon\": [635, 384, 639, 384, 641, 388, 639, 391, 635, 390], \"confidence\": 0.68}]}",
+ "error": "",
+ "tok_in": 1299,
+ "tok_out": 2846,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.062116,
+ "status": "ok",
+ "n_instances": 11
+}

@@ -1,0 +1,16 @@
+stage,system,requests,ok,median_seconds,est_cost_usd
+vb02,argon_polygon,135,135,51.08,10.62
+vb02,astra_polygon,135,135,10.69,7.24
+vb02,nb3_referring,135,135,70.44,6.75
+vb02,nb3_semantic,1,0,44.14,0.0
+vb03,argon_polygon,240,240,38.3,14.18
+vb03,astra_polygon,240,240,6.38,10.08
+vb03,molmo3_mask,375,222,1.34,0.0
+vb03,nb3_referring,240,232,77.45,11.6
+vb03,sam3_text,375,84,0.94,0.0
+vb04,argon_presence,240,240,15.54,4.68
+vb04,astra_presence,240,240,4.32,6.85
+vb04,nb3_presence,240,239,36.47,11.95
+vb06,argon,480,480,14.84,12.67
+vb06,astra,480,480,4.32,13.81
+vb06,nb3,480,480,48.5,24.0

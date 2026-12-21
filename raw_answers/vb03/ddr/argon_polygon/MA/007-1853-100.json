@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-1853-100",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 48.03,
+ "text": "{\"instances\": [{\"polygon\": [351, 473, 349, 475, 349, 478, 352, 479, 354, 477, 354, 474], \"confidence\": 0.95}, {\"polygon\": [443, 488, 440, 490, 441, 493, 444, 494, 446, 492, 446, 489], \"confidence\": 0.95}, {\"polygon\": [276, 373, 273, 375, 274, 379, 277, 380, 279, 378, 279, 374], \"confidence\": 0.95}, {\"polygon\": [122, 579, 120, 581, 120, 583, 123, 584, 125, 582, 124, 579], \"confidence\": 0.9}, {\"polygon\": [773, 320, 770, 322, 770, 325, 773, 327, 776, 325, 776, 321], \"confidence\": 0.9}, {\"polygon\": [410, 614, 408, 616, 409, 619, 412, 619, 413, 616, 412, 614], \"confidence\": 0.88}, {\"polygon\": [939, 575, 937, 577, 937, 579, 940, 580, 942, 578, 941, 575], \"confidence\": 0.85}, {\"polygon\": [268, 486, 265, 488, 265, 492, 268, 494, 272, 492, 272, 488], \"confidence\": 0.8}, {\"polygon\": [131, 507, 128, 510, 128, 514, 131, 516, 134, 514, 134, 509], \"confidence\": 0.78}, {\"polygon\": [446, 855, 443, 857, 444, 860, 449, 861, 452, 859, 450, 856], \"confidence\": 0.7}, {\"polygon\": [151, 738, 147, 740, 147, 744, 151, 746, 155, 744, 155, 740], \"confidence\": 0.65}, {\"polygon\": [781, 325, 779, 327, 780, 329, 782, 329, 783, 327], \"confidence\": 0.6}]}",
+ "error": "",
+ "tok_in": 1308,
+ "tok_out": 3106,
+ "in_w": 2048,
+ "in_h": 2048,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.067352,
+ "status": "ok",
+ "n_instances": 12
+}

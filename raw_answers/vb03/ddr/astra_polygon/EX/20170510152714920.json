@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "20170510152714920",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 15.49,
+ "text": "{\"instances\":[{\"polygon\":[1289,729,1292,728,1295,730,1298,734,1297,738,1294,737,1291,734],\"confidence\":0.96},{\"polygon\":[1299,734,1302,734,1309,738,1314,741,1318,745,1317,750,1315,753,1311,750,1307,749,1305,746,1302,743,1302,740],\"confidence\":0.98},{\"polygon\":[1293,747,1296,745,1298,746,1300,742,1303,745,1304,750,1309,751,1311,753,1315,755,1314,760,1311,763,1307,762,1304,763,1301,761,1299,757,1297,755,1297,751,1294,751],\"confidence\":0.97},{\"polygon\":[1312,767,1315,766,1318,770,1319,775,1318,779,1315,776,1314,772],\"confidence\":0.94},{\"polygon\":[1324,761,1327,760,1332,764,1333,768,1336,771,1335,775,1332,774,1329,770,1325,767,1323,765],\"confidence\":0.96},{\"polygon\":[1322,778,1325,778,1327,782,1330,782,1331,779,1333,781,1334,785,1336,788,1333,791,1330,789,1328,787,1325,788,1323,785],\"confidence\":0.94},{\"polygon\":[1336,775,1339,775,1342,778,1345,780,1347,784,1343,782,1340,780,1337,779],\"confidence\":0.74},{\"polygon\":[1335,797,1338,797,1340,801,1339,807,1336,809,1335,805],\"confidence\":0.84},{\"polygon\":[1358,803,1362,802,1366,805,1366,809,1362,810,1360,807],\"confidence\":0.53},{\"polygon\":[1397,810,1400,810,1401,814,1399,817,1397,815],\"confidence\":0.49},{\"polygon\":[1387,829,1390,830,1391,834,1389,836,1387,833],\"confidence\":0.67},{\"polygon\":[1396,836,1399,836,1401,840,1398,841,1396,839],\"confidence\":0.52},{\"polygon\":[1444,517,1447,515,1448,512,1451,513,1452,516,1450,520,1448,523,1444,522,1443,520],\"confidence\":0.94},{\"polygon\":[1457,534,1460,533,1461,530,1464,531,1465,536,1462,537,1458,537],\"confidence\":0.85},{\"polygon\":[800,357,802,356,804,360,803,363,800,363,799,361],\"confidence\":0.72}]}",
+ "error": "",
+ "tok_in": 3548,
+ "tok_out": 747,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.058264,
+ "status": "ok",
+ "n_instances": 15
+}

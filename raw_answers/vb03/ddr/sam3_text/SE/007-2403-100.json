@@ -1,0 +1,15 @@
+{
+ "arm": "sam3_text",
+ "dataset": "ddr",
+ "target": "SE",
+ "image_id": "007-2403-100",
+ "status": "no_mask",
+ "model": "facebook/sam3",
+ "latency_s": 0.94,
+ "text": "0 instances",
+ "error": "",
+ "prompt": "soft exudate cotton wool spot",
+ "gpu": "NVIDIA L4",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

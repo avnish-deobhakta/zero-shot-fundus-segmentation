@@ -1,0 +1,12 @@
+{
+ "arm": "nb3_presence",
+ "target": "HE",
+ "image_id": "007-3873-200",
+ "model": "gemini-nano-banana-3",
+ "prompt": "Does this retinal fundus photograph show at least one \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
+ "text": "",
+ "cost_usd": 0.0,
+ "latency_s": 77.17,
+ "status": "error"
+}

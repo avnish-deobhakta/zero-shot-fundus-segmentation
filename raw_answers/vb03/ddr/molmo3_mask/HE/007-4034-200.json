@@ -1,0 +1,15 @@
+{
+ "arm": "molmo3_mask",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "007-4034-200",
+ "status": "ok",
+ "model": "allenai/Molmo3-8B",
+ "latency_s": 1.6,
+ "text": "<seg id=\"1\">retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)</seg>",
+ "error": "",
+ "prompt": "Segment every retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel).",
+ "gpu": "NVIDIA L40S (max_crops 24)",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

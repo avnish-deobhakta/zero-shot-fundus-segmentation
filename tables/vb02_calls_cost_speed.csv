@@ -1,0 +1,4 @@
+arm,model,calls_designed,calls_on_drive,ok,no_mask,parse_error,error,median_latency_s,est_cost_usd,max_aspect_mismatch_pct
+nb3_referring,gemini-nano-banana-3,135,135,135,0,0,0,70.44,6.75,0.0
+astra_polygon,gpt-6.2-astra,135,135,135,0,0,0,10.69,7.24,0.0
+argon_polygon,gemini-4-argon,135,135,135,0,0,0,51.08,10.62,0.0

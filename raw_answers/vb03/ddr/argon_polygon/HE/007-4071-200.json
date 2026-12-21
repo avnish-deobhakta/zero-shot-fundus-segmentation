@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "007-4071-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 41.31,
+ "text": "{\"instances\": [{\"polygon\": [441, 559, 446, 555, 452, 559, 451, 565, 442, 566], \"confidence\": 0.92}, {\"polygon\": [623, 452, 628, 452, 629, 459, 623, 460], \"confidence\": 0.9}, {\"polygon\": [628, 307, 636, 307, 640, 315, 636, 323, 628, 321], \"confidence\": 0.85}, {\"polygon\": [581, 414, 586, 414, 587, 422, 581, 422], \"confidence\": 0.82}, {\"polygon\": [535, 530, 542, 530, 543, 539, 535, 539], \"confidence\": 0.75}, {\"polygon\": [684, 579, 693, 579, 695, 589, 685, 590], \"confidence\": 0.72}, {\"polygon\": [396, 796, 402, 797, 402, 804, 396, 803], \"confidence\": 0.7}, {\"polygon\": [595, 486, 600, 486, 600, 493, 595, 493], \"confidence\": 0.68}, {\"polygon\": [583, 358, 588, 358, 589, 365, 583, 365], \"confidence\": 0.65}, {\"polygon\": [573, 352, 578, 352, 578, 359, 573, 359], \"confidence\": 0.62}, {\"polygon\": [578, 229, 583, 229, 583, 236, 578, 236], \"confidence\": 0.6}, {\"polygon\": [640, 520, 645, 520, 645, 526, 640, 526], \"confidence\": 0.58}, {\"polygon\": [697, 514, 701, 514, 702, 521, 697, 521], \"confidence\": 0.55}, {\"polygon\": [391, 149, 397, 149, 397, 156, 391, 156], \"confidence\": 0.5}]}",
+ "error": "",
+ "tok_in": 1309,
+ "tok_out": 2934,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.063916,
+ "status": "ok",
+ "n_instances": 14
+}

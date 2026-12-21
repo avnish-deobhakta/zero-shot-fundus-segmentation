@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "20170517171357632",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 35.92,
+ "text": "{\"instances\": [{\"polygon\": [510, 159, 516, 160, 520, 166, 518, 174, 513, 177, 507, 173, 506, 165], \"confidence\": 0.92}, {\"polygon\": [699, 730, 705, 732, 707, 738, 705, 745, 699, 747, 695, 742, 695, 735], \"confidence\": 0.9}, {\"polygon\": [353, 134, 366, 137, 375, 148, 373, 164, 362, 170, 349, 164, 345, 149], \"confidence\": 0.55}, {\"polygon\": [503, 529, 512, 532, 516, 541, 512, 551, 503, 553, 497, 545, 498, 535], \"confidence\": 0.45}, {\"polygon\": [483, 99, 490, 102, 492, 110, 488, 117, 481, 116, 478, 108], \"confidence\": 0.4}]}",
+ "error": "",
+ "tok_in": 1309,
+ "tok_out": 2268,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.050596,
+ "status": "ok",
+ "n_instances": 5
+}

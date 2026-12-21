@@ -1,0 +1,17 @@
+{
+ "model_key": "argon",
+ "kind": "seg",
+ "target": "EX",
+ "image_id": "20170429221856724",
+ "model": "gemini-4-argon",
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"instances\": [{\"polygon\": [248, 621, 256, 622, 260, 627, 258, 633, 251, 635, 245, 631, 244, 625], \"confidence\": 0.85}, {\"polygon\": [321, 605, 324, 605, 325, 608, 324, 611, 321, 611, 320, 608], \"confidence\": 0.82}, {\"polygon\": [345, 502, 348, 502, 349, 505, 348, 508, 345, 508, 344, 505], \"confidence\": 0.8}, {\"polygon\": [290, 655, 297, 656, 300, 661, 297, 666, 290, 666, 287, 661], \"confidence\": 0.78}, {\"polygon\": [418, 588, 421, 588, 422, 591, 421, 594, 418, 594, 417, 591], \"confidence\": 0.75}, {\"polygon\": [579, 531, 582, 531, 583, 534, 582, 537, 579, 537, 578, 534], \"confidence\": 0.72}, {\"polygon\": [366, 366, 369, 366, 370, 369, 369, 372, 366, 372, 365, 369], \"confidence\": 0.7}, {\"polygon\": [397, 294, 400, 294, 401, 297, 400, 300, 397, 300, 396, 297], \"confidence\": 0.68}, {\"polygon\": [492, 238, 495, 238, 496, 241, 495, 244, 492, 244, 491, 241], \"confidence\": 0.65}, {\"polygon\": [293, 466, 296, 466, 297, 469, 296, 472, 293, 472, 292, 469], \"confidence\": 0.62}, {\"polygon\": [274, 648, 281, 649, 283, 654, 279, 658, 273, 656, 272, 652], \"confidence\": 0.58}]}",
+ "cost_usd": 0.064952,
+ "tok_in": 1303,
+ "tok_out": 2987,
+ "latency_s": 39.1,
+ "status": "ok"
+}

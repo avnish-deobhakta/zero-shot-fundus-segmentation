@@ -1,0 +1,16 @@
+{
+ "arm": "nb3_presence",
+ "target": "HE",
+ "image_id": "007-3983-200",
+ "model": "gemini-nano-banana-3",
+ "prompt": "Does this retinal fundus photograph show at least one \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "error": "",
+ "text": "{\n  \"present\": true,\n  \"probability\": 1.0\n}",
+ "cost_usd": 0.05,
+ "tok_in": 1202,
+ "tok_out": 2082,
+ "latency_s": 21.49,
+ "status": "ok",
+ "present": true,
+ "probability": 1.0
+}

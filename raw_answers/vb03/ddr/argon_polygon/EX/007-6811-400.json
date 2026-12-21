@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "007-6811-400",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 75.08,
+ "text": "{\"instances\": [{\"polygon\": [348, 500, 351, 500, 351, 504, 348, 504], \"confidence\": 0.85}, {\"polygon\": [484, 454, 492, 455, 496, 461, 495, 470, 489, 474, 482, 471, 479, 463], \"confidence\": 0.8}, {\"polygon\": [340, 516, 350, 518, 355, 526, 353, 537, 344, 541, 336, 535, 334, 524], \"confidence\": 0.75}, {\"polygon\": [349, 541, 360, 544, 365, 553, 362, 563, 353, 566, 345, 560, 344, 549], \"confidence\": 0.75}, {\"polygon\": [378, 584, 389, 586, 395, 594, 392, 605, 383, 609, 374, 603, 372, 592], \"confidence\": 0.7}, {\"polygon\": [451, 439, 458, 440, 461, 446, 458, 452, 451, 453, 447, 447], \"confidence\": 0.68}, {\"polygon\": [621, 381, 628, 384, 625, 398, 622, 412, 616, 417, 610, 411, 612, 396], \"confidence\": 0.6}]}",
+ "error": "",
+ "tok_in": 1303,
+ "tok_out": 4823,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.101672,
+ "status": "ok",
+ "n_instances": 7
+}

@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "007-2408-100",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 12.23,
+ "text": "{\"instances\":[{\"polygon\":[1076,128,1078,122,1082,120,1087,121,1088,126,1084,130,1079,131],\"confidence\":0.55},{\"polygon\":[1089,133,1092,129,1098,128,1102,131,1102,135,1097,140,1092,140,1089,137],\"confidence\":0.78},{\"polygon\":[1109,135,1114,130,1120,131,1124,136,1127,142,1125,146,1119,148,1114,144,1109,143],\"confidence\":0.8},{\"polygon\":[1134,134,1138,131,1143,130,1148,133,1152,138,1149,141,1144,143,1139,143,1135,140],\"confidence\":0.87},{\"polygon\":[1076,154,1079,150,1085,149,1088,152,1086,157,1081,160,1077,159],\"confidence\":0.52},{\"polygon\":[1105,163,1108,160,1113,160,1115,164,1112,168,1107,171,1104,168],\"confidence\":0.46},{\"polygon\":[1121,165,1125,161,1129,163,1131,168,1130,175,1127,179,1122,179,1120,174],\"confidence\":0.57},{\"polygon\":[1373,1034,1375,1029,1379,1026,1384,1027,1389,1030,1390,1034,1386,1039,1380,1041,1376,1039],\"confidence\":0.82},{\"polygon\":[1383,1021,1386,1017,1391,1018,1394,1022,1393,1027,1389,1029,1385,1026],\"confidence\":0.55},{\"polygon\":[1344,1031,1347,1027,1352,1026,1355,1029,1353,1033,1349,1036,1345,1035],\"confidence\":0.42},{\"polygon\":[1327,1042,1330,1039,1334,1039,1336,1043,1334,1046,1330,1047,1327,1045],\"confidence\":0.37}]}",
+ "error": "",
+ "tok_in": 3548,
+ "tok_out": 556,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.050624,
+ "status": "ok",
+ "n_instances": 11
+}

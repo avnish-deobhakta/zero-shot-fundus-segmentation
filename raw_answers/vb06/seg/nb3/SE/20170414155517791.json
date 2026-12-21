@@ -1,0 +1,17 @@
+{
+ "model_key": "nb3",
+ "kind": "seg",
+ "target": "SE",
+ "image_id": "20170414155517791",
+ "model": "gemini-nano-banana-3",
+ "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"every soft exudate (cotton wool spot: pale fluffy white patch with blurred edges) in this retinal fundus photograph\" are filled with solid white and the rest of the image is filled with solid black.",
+ "in_w": 1380,
+ "in_h": 1382,
+ "error": "",
+ "text": "",
+ "cost_usd": 0.05,
+ "tok_in": 1192,
+ "tok_out": 6890,
+ "latency_s": 41.46,
+ "status": "ok"
+}

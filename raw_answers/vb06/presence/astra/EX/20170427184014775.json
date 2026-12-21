@@ -1,0 +1,19 @@
+{
+ "model_key": "astra",
+ "kind": "presence",
+ "target": "EX",
+ "image_id": "20170427184014775",
+ "model": "gpt-6.2-astra",
+ "prompt": "Does this retinal fundus photograph show at least one \"hard exudate (small bright yellow-white deposit with sharp edges)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"present\":true,\"probability\":0.71}",
+ "cost_usd": 0.029416,
+ "tok_in": 3427,
+ "tok_out": 50,
+ "latency_s": 8.07,
+ "status": "ok",
+ "present": true,
+ "probability": 0.71
+}

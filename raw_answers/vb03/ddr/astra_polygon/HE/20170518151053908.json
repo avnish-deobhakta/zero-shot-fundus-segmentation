@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "20170518151053908",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 13.29,
+ "text": "{\"instances\":[{\"polygon\":[715,146,729,138,746,130,757,128,760,137,757,151,751,167,745,181,739,190,735,178,728,176,724,167,717,161],\"confidence\":0.94},{\"polygon\":[759,192,764,184,771,183,776,189,775,197,769,205,761,204,758,200],\"confidence\":0.68},{\"polygon\":[671,431,676,433,679,439,680,446,676,447,673,442],\"confidence\":0.55},{\"polygon\":[472,622,477,619,482,620,486,625,483,630,477,631,473,628],\"confidence\":0.84},{\"polygon\":[459,838,464,833,469,826,479,823,487,826,491,833,491,839,498,844,495,852,487,859,480,866,471,867,466,860,465,853,460,850],\"confidence\":0.88},{\"polygon\":[534,912,538,907,544,906,547,909,546,915,541,919,535,919],\"confidence\":0.93},{\"polygon\":[809,846,820,849,832,854,848,864,857,873,862,883,876,898,887,906,896,918,884,916,871,911,854,905,841,896,831,885,823,873,816,859],\"confidence\":0.99},{\"polygon\":[1154,445,1159,437,1165,428,1174,424,1183,427,1187,433,1183,441,1175,445,1165,446,1158,451,1153,450],\"confidence\":0.7},{\"polygon\":[1190,451,1194,450,1199,453,1199,457,1195,458,1191,455],\"confidence\":0.65},{\"polygon\":[1186,973,1190,964,1193,956,1200,955,1204,962,1206,970,1203,978,1197,982,1190,981],\"confidence\":0.83},{\"polygon\":[940,894,947,896,954,902,953,908,947,909,941,904,938,899],\"confidence\":0.47}]}",
+ "error": "",
+ "tok_in": 3554,
+ "tok_out": 547,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.050312,
+ "status": "ok",
+ "n_instances": 11
+}

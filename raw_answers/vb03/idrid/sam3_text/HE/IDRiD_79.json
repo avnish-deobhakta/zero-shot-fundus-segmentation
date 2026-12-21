@@ -1,0 +1,15 @@
+{
+ "arm": "sam3_text",
+ "dataset": "idrid",
+ "target": "HE",
+ "image_id": "IDRiD_79",
+ "status": "ok",
+ "model": "facebook/sam3",
+ "latency_s": 0.99,
+ "text": "2 instances",
+ "error": "",
+ "prompt": "retinal haemorrhage",
+ "gpu": "NVIDIA L4",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

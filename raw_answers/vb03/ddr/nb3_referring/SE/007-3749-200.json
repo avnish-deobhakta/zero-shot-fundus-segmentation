@@ -1,0 +1,18 @@
+{
+ "arm": "nb3_referring",
+ "dataset": "ddr",
+ "target": "SE",
+ "image_id": "007-3749-200",
+ "model": "gemini-nano-banana-3",
+ "effort": "high",
+ "latency_s": 57.21,
+ "text": "",
+ "error": "BadRequestError: Error code: 400 - {'error': {'message': 'The input token count exceeds the maximum number of tokens allowed (131072); input token count: 177297.', 'code': 'invalid_request'}}",
+ "tok_in": null,
+ "tok_out": null,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"every soft exudate (cotton wool spot: pale fluffy white patch with blurred edges) in this retinal fundus photograph\" are filled with solid white and the rest of the image is filled with solid black.",
+ "status": "error",
+ "cost_usd": 0.0
+}

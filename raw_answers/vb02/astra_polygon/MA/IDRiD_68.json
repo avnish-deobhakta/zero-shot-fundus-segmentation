@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "MA",
+ "image_id": 68,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 15.81,
+ "text": "{\"instances\":[{\"polygon\":[825,93,830,91,835,94,836,100,833,106,827,107,823,102,823,97],\"confidence\":0.64},{\"polygon\":[1427,137,1433,135,1440,138,1443,145,1441,152,1435,155,1429,152,1425,145],\"confidence\":0.72},{\"polygon\":[1511,246,1517,244,1523,247,1526,254,1525,260,1518,262,1512,258,1509,252],\"confidence\":0.73},{\"polygon\":[984,335,991,331,997,334,997,340,992,347,985,349,981,345,981,340],\"confidence\":0.66},{\"polygon\":[1053,494,1057,492,1061,494,1060,498,1055,500,1052,498],\"confidence\":0.51},{\"polygon\":[1459,428,1466,427,1470,432,1469,437,1464,439,1459,436,1456,432],\"confidence\":0.46},{\"polygon\":[1527,452,1533,450,1539,453,1541,459,1538,465,1532,466,1527,461],\"confidence\":0.54},{\"polygon\":[1480,508,1487,505,1492,508,1491,515,1485,520,1479,519,1477,514],\"confidence\":0.57},{\"polygon\":[1546,499,1553,495,1560,497,1565,503,1562,511,1555,515,1547,513,1542,508],\"confidence\":0.67},{\"polygon\":[894,620,899,617,903,619,902,624,897,628,893,625],\"confidence\":0.72},{\"polygon\":[973,629,977,626,982,628,981,634,977,638,973,636],\"confidence\":0.57}]}",
+ "error": "",
+ "tok_in": 3544,
+ "tok_out": 468,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.047072,
+ "status": "ok",
+ "n_instances": 11
+}

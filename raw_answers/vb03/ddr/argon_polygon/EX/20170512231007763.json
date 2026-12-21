@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "20170512231007763",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 95.52,
+ "text": "{\"instances\": [{\"polygon\": [437, 368, 450, 366, 463, 368, 468, 376, 471, 386, 477, 386, 481, 374, 483, 360, 491, 361, 495, 375, 493, 396, 486, 405, 475, 414, 460, 420, 450, 423, 445, 418, 449, 410, 441, 401, 436, 386], \"confidence\": 0.98}, {\"polygon\": [466, 312, 474, 312, 484, 316, 486, 326, 490, 334, 490, 354, 479, 354, 475, 342, 473, 331, 464, 334, 460, 346, 453, 345, 454, 336, 460, 326], \"confidence\": 0.95}, {\"polygon\": [445, 546, 449, 545, 451, 548, 450, 551, 445, 551], \"confidence\": 0.9}, {\"polygon\": [427, 379, 431, 379, 432, 384, 427, 385], \"confidence\": 0.85}, {\"polygon\": [440, 558, 443, 558, 444, 562, 440, 563], \"confidence\": 0.75}, {\"polygon\": [456, 560, 459, 560, 460, 564, 456, 565], \"confidence\": 0.7}, {\"polygon\": [470, 564, 474, 564, 475, 568, 470, 569], \"confidence\": 0.65}, {\"polygon\": [480, 565, 484, 565, 485, 569, 480, 570], \"confidence\": 0.6}, {\"polygon\": [792, 533, 796, 533, 798, 544, 793, 545], \"confidence\": 0.55}, {\"polygon\": [435, 249, 439, 249, 439, 253, 435, 253], \"confidence\": 0.45}]}",
+ "error": "",
+ "tok_in": 1303,
+ "tok_out": 6013,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.125472,
+ "status": "ok",
+ "n_instances": 10
+}

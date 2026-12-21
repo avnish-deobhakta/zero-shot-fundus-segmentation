@@ -1,0 +1,16 @@
+{
+ "arm": "nb3_presence",
+ "target": "SE",
+ "image_id": "007-4679-200",
+ "model": "gemini-nano-banana-3",
+ "prompt": "Does this retinal fundus photograph show at least one \"soft exudate (cotton wool spot: pale fluffy white patch with blurred edges)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "error": "",
+ "text": "{\"present\": true, \"probability\": 0.65}",
+ "cost_usd": 0.05,
+ "tok_in": 1198,
+ "tok_out": 10080,
+ "latency_s": 56.43,
+ "status": "ok",
+ "present": true,
+ "probability": 0.65
+}

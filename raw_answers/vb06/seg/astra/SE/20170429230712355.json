@@ -1,0 +1,17 @@
+{
+ "model_key": "astra",
+ "kind": "seg",
+ "target": "SE",
+ "image_id": "20170429230712355",
+ "model": "gpt-6.2-astra",
+ "prompt": "Segment every instance of \"soft exudate (cotton wool spot: pale fluffy white patch with blurred edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"instances\":[{\"polygon\":[640,763,650,761,659,767,664,776,673,784,679,795,688,801,695,811,699,823,697,833,702,842,706,852,705,863,698,869,688,865,680,857,674,859,669,854,663,853,657,844,650,839,647,830,641,824,638,815,635,806,638,798,635,788,636,779],\"confidence\":0.61}]}",
+ "cost_usd": 0.034536,
+ "tok_in": 3552,
+ "tok_out": 153,
+ "latency_s": 7.81,
+ "status": "ok"
+}

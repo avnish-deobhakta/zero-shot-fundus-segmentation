@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "20170517171348722",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 10.64,
+ "text": "{\"instances\":[{\"polygon\":[992,86,995,84,998,85,1000,87,1003,88,1001,91,998,93,995,94,992,92,991,89],\"confidence\":0.95},{\"polygon\":[948,93,951,90,953,91,954,94,953,98,950,99,948,97],\"confidence\":0.86},{\"polygon\":[954,79,957,77,959,79,960,82,958,86,955,85,953,82],\"confidence\":0.82},{\"polygon\":[999,103,1002,100,1004,102,1006,105,1004,109,1002,108,1001,105,999,105],\"confidence\":0.74},{\"polygon\":[940,85,942,83,944,85,943,89,941,89],\"confidence\":0.53},{\"polygon\":[1006,79,1009,78,1011,80,1010,82,1007,82],\"confidence\":0.47},{\"polygon\":[884,712,887,709,891,706,891,709,888,713,885,715,884,714],\"confidence\":0.77},{\"polygon\":[724,1033,728,1030,732,1030,735,1033,735,1036,732,1039,728,1041,725,1038],\"confidence\":0.57},{\"polygon\":[735,1038,739,1035,744,1034,743,1037,739,1040,736,1041],\"confidence\":0.42},{\"polygon\":[682,1128,686,1125,691,1126,694,1130,692,1135,688,1137,683,1135,681,1132],\"confidence\":0.44}]}",
+ "error": "",
+ "tok_in": 3548,
+ "tok_out": 413,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.044904,
+ "status": "ok",
+ "n_instances": 10
+}

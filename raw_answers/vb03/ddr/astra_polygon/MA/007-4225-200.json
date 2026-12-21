@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-4225-200",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 13.79,
+ "text": "{\"instances\":[{\"polygon\":[762,268,765,266,769,268,770,272,768,275,764,276,761,273],\"confidence\":0.66},{\"polygon\":[733,383,737,382,740,384,739,388,736,391,732,390,732,386],\"confidence\":0.89},{\"polygon\":[1020,136,1024,134,1028,137,1028,142,1025,146,1020,145,1018,141],\"confidence\":0.61},{\"polygon\":[1186,259,1191,258,1194,261,1193,265,1190,268,1186,266,1184,263],\"confidence\":0.47},{\"polygon\":[1261,423,1266,422,1269,425,1268,430,1265,432,1261,431,1259,427],\"confidence\":0.52},{\"polygon\":[1356,461,1361,459,1365,461,1366,465,1362,469,1357,469,1354,466],\"confidence\":0.52},{\"polygon\":[1585,533,1589,532,1593,536,1592,542,1588,545,1584,543,1582,538],\"confidence\":0.62},{\"polygon\":[1388,651,1393,650,1397,652,1397,656,1393,659,1389,658,1387,655],\"confidence\":0.64},{\"polygon\":[1487,687,1492,686,1496,689,1495,693,1491,696,1487,695,1485,691],\"confidence\":0.58},{\"polygon\":[1588,682,1592,681,1595,684,1595,688,1591,691,1587,689,1586,686],\"confidence\":0.49},{\"polygon\":[526,784,530,783,533,786,533,790,529,793,525,791,524,787],\"confidence\":0.55},{\"polygon\":[541,796,545,794,548,797,548,801,544,804,540,802],\"confidence\":0.43},{\"polygon\":[1288,886,1292,884,1295,886,1294,890,1290,894,1287,892],\"confidence\":0.58},{\"polygon\":[1545,886,1550,885,1553,888,1552,893,1548,895,1544,893,1543,889],\"confidence\":0.59},{\"polygon\":[1333,935,1338,934,1340,937,1339,941,1335,943,1332,941],\"confidence\":0.41},{\"polygon\":[1360,1031,1364,1029,1368,1031,1367,1035,1363,1037,1360,1035],\"confidence\":0.45},{\"polygon\":[1304,1186,1308,1184,1312,1186,1313,1189,1310,1192,1305,1191],\"confidence\":0.47}]}",
+ "error": "",
+ "tok_in": 3544,
+ "tok_out": 704,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.056512,
+ "status": "ok",
+ "n_instances": 17
+}

@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "HE",
+ "image_id": 61,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 64.24,
+ "text": "{\"instances\": [{\"polygon\": [196, 596, 228, 667, 288, 738, 369, 783, 449, 807, 454, 826, 394, 823, 386, 845, 421, 885, 488, 916, 504, 946, 492, 976, 454, 954, 427, 941, 409, 956, 366, 952, 307, 911, 250, 845, 207, 751, 184, 646, 186, 600], \"confidence\": 0.93}, {\"polygon\": [222, 134, 229, 91, 272, 39, 318, 2, 353, 2, 348, 37, 286, 102, 250, 169, 231, 174], \"confidence\": 0.92}, {\"polygon\": [641, 267, 667, 268, 698, 305, 698, 328, 672, 355, 649, 345, 639, 294], \"confidence\": 0.9}, {\"polygon\": [561, 255, 583, 229, 597, 234, 595, 268, 577, 288, 560, 285], \"confidence\": 0.9}, {\"polygon\": [256, 360, 326, 285, 349, 281, 349, 301, 288, 366, 258, 376], \"confidence\": 0.89}, {\"polygon\": [351, 703, 401, 717, 444, 725, 447, 746, 401, 753, 355, 727], \"confidence\": 0.89}, {\"polygon\": [278, 502, 314, 507, 342, 521, 338, 533, 302, 527, 276, 514], \"confidence\": 0.89}, {\"polygon\": [153, 246, 170, 245, 181, 270, 180, 290, 161, 286, 152, 265], \"confidence\": 0.88}, {\"polygon\": [425, 153, 440, 155, 461, 188, 456, 202, 436, 194, 424, 168], \"confidence\": 0.88}, {\"polygon\": [624, 406, 639, 407, 646, 434, 633, 444, 623, 427], \"confidence\": 0.88}, {\"polygon\": [743, 509, 753, 509, 756, 523, 745, 526], \"confidence\": 0.88}, {\"polygon\": [535, 319, 568, 319, 577, 343, 548, 357, 532, 341], \"confidence\": 0.86}, {\"polygon\": [469, 64, 495, 65, 498, 96, 481, 108, 469, 92], \"confidence\": 0.85}, {\"polygon\": [527, 247, 543, 245, 550, 261, 535, 268], \"confidence\": 0.85}, {\"polygon\": [612, 240, 629, 242, 641, 255, 627, 267, 613, 257], \"confidence\": 0.84}, {\"polygon\": [386, 358, 423, 355, 431, 373, 402, 391, 385, 381], \"confidence\": 0.84}, {\"polygon\": [522, 780, 568, 775, 596, 792, 579, 828, 530, 818], \"confidence\": 0.84}, {\"polygon\": [672, 835, 684, 835, 686, 851, 673, 852], \"confidence\": 0.83}, {\"polygon\": [257, 386, 290, 381, 296, 396, 271, 415, 255, 410], \"confidence\": 0.82}, {\"polygon\": [276, 214, 300, 216, 306, 234, 282, 237], \"confidence\": 0.82}, {\"polygon\": [445, 120, 482, 115, 494, 125, 463, 141], \"confidence\": 0.81}, {\"polygon\": [765, 275, 782, 276, 789, 326, 770, 344, 761, 318], \"confidence\": 0.8}, {\"polygon\": [213, 35, 244, 3, 278, 2, 239, 55, 217, 68], \"confidence\": 0.8}, {\"polygon\": [592, 835, 608, 833, 613, 855, 596, 859], \"confidence\": 0.79}, {\"polygon\": [694, 405, 709, 406, 712, 424, 696, 424], \"confidence\": 0.78}, {\"polygon\": [602, 450, 610, 450, 611, 460, 602, 460], \"confidence\": 0.77}]}",
+ "error": "",
+ "tok_in": 1336,
+ "tok_out": 4317,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.091684,
+ "status": "ok",
+ "n_instances": 26
+}

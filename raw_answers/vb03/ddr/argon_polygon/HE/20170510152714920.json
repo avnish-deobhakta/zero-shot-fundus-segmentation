@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "20170510152714920",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 45.91,
+ "text": "{\"instances\": [{\"polygon\": [723, 540, 720, 546, 722, 554, 727, 556, 731, 551, 731, 544, 727, 540], \"confidence\": 0.95}, {\"polygon\": [507, 566, 505, 570, 511, 574, 515, 572, 512, 567], \"confidence\": 0.8}, {\"polygon\": [734, 338, 733, 345, 738, 347, 742, 344, 740, 338], \"confidence\": 0.65}, {\"polygon\": [593, 765, 592, 770, 596, 772, 599, 769, 597, 765], \"confidence\": 0.6}, {\"polygon\": [586, 487, 584, 496, 590, 500, 594, 495, 592, 487], \"confidence\": 0.5}, {\"polygon\": [570, 762, 569, 769, 574, 771, 578, 767, 576, 761], \"confidence\": 0.4}, {\"polygon\": [696, 312, 694, 320, 700, 323, 704, 318, 702, 312], \"confidence\": 0.35}, {\"polygon\": [534, 801, 533, 808, 538, 810, 540, 804, 538, 800], \"confidence\": 0.3}]}",
+ "error": "",
+ "tok_in": 1309,
+ "tok_out": 2841,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.062056,
+ "status": "ok",
+ "n_instances": 8
+}

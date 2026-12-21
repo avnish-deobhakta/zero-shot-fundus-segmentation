@@ -1,0 +1,97 @@
+NB3 missing rows: [{'dataset': 'ddr', 'target': 'SE', 'image_id': '007-2407-100', 'pos': False}, {'dataset': 'ddr', 'target': 'HE', 'image_id': '007-2428-100', 'pos': True}, {'dataset': 'ddr', 'target': 'EX', 'image_id': '007-2468-100', 'pos': False}, {'dataset': 'ddr', 'target': 'EX', 'image_id': '007-2808-100', 'pos': False}, {'dataset': 'ddr', 'target': 'SE', 'image_id': '007-3749-200', 'pos': False}, {'dataset': 'ddr', 'target': 'SE', 'image_id': '007-3780-200', 'pos': False}, {'dataset': 'ddr', 'target': 'MA', 'image_id': '20170512231007763', 'pos': False}, {'dataset': 'ddr', 'target': 'HE', 'image_id': '20170512231007763', 'pos': True}]
+
+## Dice, mean (95% percentile bootstrap over images, 2000 resamples, seed 0); positives only; "zero" = failed requests scored 0
+idrid OD NB3: n=27/27 0.968 (0.959 to 0.975)
+idrid OD Astra: n=27/27 0.968 (0.961 to 0.973)
+idrid OD Argon: n=27/27 0.954 (0.944 to 0.961)
+idrid MA NB3: n=27/27 0.081 (0.038 to 0.130)
+idrid MA Astra: n=27/27 0.257 (0.217 to 0.294)
+idrid MA Argon: n=27/27 0.062 (0.045 to 0.079)
+idrid HE NB3: n=27/27 0.165 (0.098 to 0.240)
+idrid HE Astra: n=27/27 0.340 (0.269 to 0.411)
+idrid HE Argon: n=27/27 0.331 (0.257 to 0.408)
+idrid EX NB3: n=27/27 0.456 (0.389 to 0.522)
+idrid EX Astra: n=27/27 0.462 (0.411 to 0.512)
+idrid EX Argon: n=27/27 0.390 (0.338 to 0.443)
+idrid SE NB3: n=14/14 0.506 (0.335 to 0.671)
+idrid SE Astra: n=14/14 0.473 (0.300 to 0.637)
+idrid SE Argon: n=14/14 0.495 (0.366 to 0.610)
+ddr MA NB3: n=30/30 0.088 (0.036 to 0.151)
+ddr MA Astra: n=30/30 0.275 (0.196 to 0.358)
+ddr MA Argon: n=30/30 0.101 (0.056 to 0.152)
+ddr HE NB3: n=47/49 0.287 (0.214 to 0.358) | zero-imputed 0.275 (0.201 to 0.347)
+ddr HE Astra: n=49/49 0.375 (0.306 to 0.445)
+ddr HE Argon: n=49/49 0.358 (0.298 to 0.422)
+ddr EX NB3: n=44/44 0.397 (0.332 to 0.457)
+ddr EX Astra: n=44/44 0.435 (0.384 to 0.482)
+ddr EX Argon: n=44/44 0.287 (0.242 to 0.333)
+ddr SE NB3: n=11/11 0.321 (0.132 to 0.504)
+ddr SE Astra: n=11/11 0.475 (0.256 to 0.672)
+ddr SE Argon: n=11/11 0.398 (0.199 to 0.582)
+
+## DDR paired mean Dice differences between hosted systems (images scored by both; bootstrap 95%)
+MA NB3 minus Astra: n=30 -0.187 (-0.268 to -0.115)
+MA NB3 minus Argon: n=30 -0.013 (-0.078 to +0.047)
+MA Astra minus Argon: n=30 +0.174 (+0.110 to +0.238)
+HE NB3 minus Astra: n=47 -0.084 (-0.144 to -0.024)
+HE NB3 minus Argon: n=47 -0.068 (-0.114 to -0.021)
+HE Astra minus Argon: n=49 +0.017 (-0.032 to +0.066)
+EX NB3 minus Astra: n=44 -0.038 (-0.095 to +0.010)
+EX NB3 minus Argon: n=44 +0.110 (+0.063 to +0.156)
+EX Astra minus Argon: n=44 +0.148 (+0.100 to +0.194)
+SE NB3 minus Astra: n=11 -0.154 (-0.305 to -0.042)
+SE NB3 minus Argon: n=11 -0.078 (-0.225 to +0.079)
+SE Astra minus Argon: n=11 +0.077 (-0.077 to +0.260)
+
+## Reference-discordant image-target pairs on DDR lesion photographs (no lesion of that type marked, model drew one)
+NB3: 69/100 answered; all 106 pairs: bounds 69 to 75
+Astra: 65/106 answered; all 106 pairs: bounds 65 to 65
+Argon: 70/106 answered; all 106 pairs: bounds 70 to 70
+
+## Figure 2 check, DDR MA positives n= 30 median-area candidates: [{'image_id': '007-3730-200', 'gt_px': 251}, {'image_id': '007-3973-200', 'gt_px': 506}]
+[{'image_id': '007-3730-200', 'status': 'ok', 'pred_px': 716, 'dice': 0.0}]
+[{'image_id': '007-3973-200', 'status': 'ok', 'pred_px': 0, 'dice': 0.0}]
+NB3 MA DDR positives status: {'ok': 30} pred_px==0: 7
+status no_mask by hosted arm (all rows): {('argon_polygon', 'ok'): 375, ('astra_polygon', 'ok'): 375, ('nb3_referring', 'ok'): 367}
+
+## Presence question on DDR lesion photographs: AUC per target (bootstrap over images), pooled sens/spec with whole-image bootstrap
+nb3_presence MA: n=60 (pos 30) AUC 0.46 (0.32 to 0.60)
+nb3_presence HE: n=59 (pos 48) AUC 0.67 (0.45 to 0.87)
+nb3_presence EX: n=60 (pos 44) AUC 0.87 (0.74 to 0.96)
+nb3_presence SE: n=60 (pos 11) AUC 0.79 (0.64 to 0.91)
+nb3_presence pooled: sens 0.77 (0.70 to 0.84), spec 0.54 (0.44 to 0.64)
+astra_presence MA: n=60 (pos 30) AUC 0.49 (0.35 to 0.64)
+astra_presence HE: n=60 (pos 49) AUC 0.74 (0.55 to 0.90)
+astra_presence EX: n=60 (pos 44) AUC 0.93 (0.84 to 0.99)
+astra_presence SE: n=60 (pos 11) AUC 0.81 (0.67 to 0.93)
+astra_presence pooled: sens 0.96 (0.93 to 0.99), spec 0.44 (0.35 to 0.53)
+argon_presence MA: n=60 (pos 30) AUC 0.48 (0.34 to 0.63)
+argon_presence HE: n=60 (pos 49) AUC 0.81 (0.68 to 0.92)
+argon_presence EX: n=60 (pos 44) AUC 0.90 (0.79 to 0.98)
+argon_presence SE: n=60 (pos 11) AUC 0.84 (0.67 to 0.97)
+argon_presence pooled: sens 0.96 (0.92 to 0.99), spec 0.48 (0.40 to 0.56)
+NB3 HE in VB04 table: n pos 48 mean dice 0.285
+
+## Grade-0 photographs (n=60): paired drew-any versus said-yes-any, per photograph
+NB3: both 10, mask only 17, yes only 2, neither 31; drew minus said = +25 points (+13 to +38); exact McNemar P=0.00073
+   MA: both 0, mask only 2, yes only 0, neither 58
+   HE: both 0, mask only 1, yes only 0, neither 59
+   EX: both 7, mask only 4, yes only 2, neither 47
+   SE: both 5, mask only 20, yes only 1, neither 34
+Astra: both 12, mask only 8, yes only 0, neither 40; drew minus said = +13 points (+5 to +22); exact McNemar P=0.0078
+   MA: both 0, mask only 1, yes only 1, neither 58
+   HE: both 0, mask only 0, yes only 0, neither 60
+   EX: both 10, mask only 7, yes only 0, neither 43
+   SE: both 3, mask only 2, yes only 0, neither 55
+Argon: both 14, mask only 38, yes only 0, neither 8; drew minus said = +63 points (+50 to +77); exact McNemar P=7.3e-12
+   MA: both 9, mask only 39, yes only 0, neither 12
+   HE: both 3, mask only 22, yes only 0, neither 35
+   EX: both 8, mask only 14, yes only 0, neither 38
+   SE: both 0, mask only 5, yes only 0, neither 55
+
+## Grade-0: photographs with any output above an area floor (pixels at model-input scale, long side 2048; post hoc)
+NB3 {'>0px': 27, '>10px': 27, '>50px': 27, '>200px': 26, '>1000px': 23} median px of nonempty outputs: 3024
+Astra {'>0px': 20, '>10px': 20, '>50px': 15, '>200px': 8, '>1000px': 4} median px of nonempty outputs: 159
+Argon {'>0px': 52, '>10px': 52, '>50px': 51, '>200px': 36, '>1000px': 11} median px of nonempty outputs: 242
+
+Wilson 0/12 (0, 24.3) 10/12 (55.2, 95.3)

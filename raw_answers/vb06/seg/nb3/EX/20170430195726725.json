@@ -1,0 +1,17 @@
+{
+ "model_key": "nb3",
+ "kind": "seg",
+ "target": "EX",
+ "image_id": "20170430195726725",
+ "model": "gemini-nano-banana-3",
+ "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"every hard exudate (small bright yellow-white deposit with sharp edges) in this retinal fundus photograph\" are filled with solid white and the rest of the image is filled with solid black.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "",
+ "cost_usd": 0.05,
+ "tok_in": 1190,
+ "tok_out": 7656,
+ "latency_s": 46.13,
+ "status": "ok"
+}

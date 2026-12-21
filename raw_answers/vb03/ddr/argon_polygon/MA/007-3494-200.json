@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-3494-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 90.58,
+ "text": "{\"instances\": [{\"polygon\": [689, 375, 692, 373, 695, 375, 695, 379, 692, 381, 689, 379], \"confidence\": 0.94}, {\"polygon\": [703, 371, 706, 369, 710, 371, 710, 375, 706, 377, 703, 375], \"confidence\": 0.93}, {\"polygon\": [784, 459, 788, 457, 792, 459, 792, 465, 788, 467, 784, 465], \"confidence\": 0.92}, {\"polygon\": [712, 389, 715, 387, 718, 389, 718, 393, 715, 395, 712, 393], \"confidence\": 0.9}, {\"polygon\": [689, 347, 692, 345, 695, 347, 695, 351, 692, 353, 689, 351], \"confidence\": 0.89}, {\"polygon\": [469, 220, 474, 218, 478, 221, 477, 226, 472, 228, 468, 225], \"confidence\": 0.87}, {\"polygon\": [725, 375, 728, 373, 731, 375, 731, 379, 728, 381, 725, 379], \"confidence\": 0.86}, {\"polygon\": [675, 391, 678, 389, 681, 391, 681, 395, 678, 397, 675, 395], \"confidence\": 0.85}, {\"polygon\": [728, 410, 731, 408, 734, 410, 734, 414, 731, 416, 728, 414], \"confidence\": 0.83}, {\"polygon\": [707, 486, 710, 484, 713, 486, 713, 490, 710, 492, 707, 490], \"confidence\": 0.82}, {\"polygon\": [484, 196, 487, 194, 490, 196, 490, 200, 487, 202, 484, 200], \"confidence\": 0.81}, {\"polygon\": [646, 437, 649, 435, 652, 437, 652, 441, 649, 443, 646, 441], \"confidence\": 0.8}, {\"polygon\": [659, 558, 662, 556, 666, 558, 666, 562, 662, 564, 659, 562], \"confidence\": 0.79}, {\"polygon\": [679, 575, 682, 573, 685, 575, 685, 579, 682, 581, 679, 579], \"confidence\": 0.78}, {\"polygon\": [720, 684, 724, 682, 728, 684, 728, 689, 724, 691, 720, 689], \"confidence\": 0.77}, {\"polygon\": [735, 686, 738, 684, 742, 686, 742, 691, 738, 693, 735, 691], \"confidence\": 0.76}, {\"polygon\": [689, 675, 692, 673, 696, 675, 696, 680, 692, 682, 689, 680], \"confidence\": 0.75}, {\"polygon\": [604, 354, 607, 352, 610, 354, 610, 358, 607, 360, 604, 358], \"confidence\": 0.74}, {\"polygon\": [565, 363, 568, 361, 571, 363, 571, 367, 568, 369, 565, 367], \"confidence\": 0.72}, {\"polygon\": [669, 606, 672, 604, 675, 606, 675, 610, 672, 612, 669, 610], \"confidence\": 0.71}, {\"polygon\": [653, 702, 656, 700, 659, 702, 659, 706, 656, 708, 653, 706], \"confidence\": 0.7}, {\"polygon\": [641, 710, 644, 708, 647, 710, 647, 714, 644, 716, 641, 714], \"confidence\": 0.69}, {\"polygon\": [688, 741, 692, 739, 696, 741, 696, 746, 692, 748, 688, 746], \"confidence\": 0.68}, {\"polygon\": [408, 379, 411, 377, 414, 379, 414, 383, 411, 385, 408, 383], \"confidence\": 0.66}, {\"polygon\": [625, 736, 628, 734, 631, 736, 631, 740, 628, 742, 625, 740], \"confidence\": 0.65}, {\"polygon\": [704, 650, 707, 648, 710, 650, 710, 654, 707, 656, 704, 654], \"confidence\": 0.63}, {\"polygon\": [442, 571, 445, 569, 448, 571, 448, 575, 445, 577, 442, 575], \"confidence\": 0.61}]}",
+ "error": "",
+ "tok_in": 1283,
+ "tok_out": 6801,
+ "in_w": 2048,
+ "in_h": 1536,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.141152,
+ "status": "ok",
+ "n_instances": 27
+}

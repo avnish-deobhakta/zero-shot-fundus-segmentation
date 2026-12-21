@@ -1,0 +1,19 @@
+{
+ "model_key": "argon",
+ "kind": "presence",
+ "target": "EX",
+ "image_id": "20170417113313915",
+ "model": "gemini-4-argon",
+ "prompt": "Does this retinal fundus photograph show at least one \"hard exudate (small bright yellow-white deposit with sharp edges)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"present\": true, \"probability\": 0.85}",
+ "cost_usd": 0.02714,
+ "tok_in": 1190,
+ "tok_out": 1119,
+ "latency_s": 24.67,
+ "status": "ok",
+ "present": true,
+ "probability": 0.85
+}

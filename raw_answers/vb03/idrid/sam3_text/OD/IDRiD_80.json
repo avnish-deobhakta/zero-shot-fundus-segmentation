@@ -1,0 +1,15 @@
+{
+ "arm": "sam3_text",
+ "dataset": "idrid",
+ "target": "OD",
+ "image_id": "IDRiD_80",
+ "status": "ok",
+ "model": "facebook/sam3",
+ "latency_s": 0.96,
+ "text": "1 instances",
+ "error": "",
+ "prompt": "optic disc",
+ "gpu": "NVIDIA L4",
+ "cost_usd": 0.0,
+ "via": "modal"
+}

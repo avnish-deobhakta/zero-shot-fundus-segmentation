@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "20170518151053908",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 56.85,
+ "text": "{\"instances\": [{\"polygon\": [591, 378, 596, 377, 601, 385, 601, 391, 597, 396, 592, 395, 590, 389, 590, 382], \"confidence\": 0.92}, {\"polygon\": [589, 369, 593, 369, 594, 373, 590, 374], \"confidence\": 0.65}, {\"polygon\": [593, 406, 597, 406, 597, 410, 593, 410], \"confidence\": 0.55}, {\"polygon\": [637, 238, 640, 238, 640, 242, 637, 242], \"confidence\": 0.5}, {\"polygon\": [528, 164, 531, 164, 531, 168, 528, 168], \"confidence\": 0.45}]}",
+ "error": "",
+ "tok_in": 1303,
+ "tok_out": 3393,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.073072,
+ "status": "ok",
+ "n_instances": 5
+}

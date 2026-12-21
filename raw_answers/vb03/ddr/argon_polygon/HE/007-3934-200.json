@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "007-3934-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 39.63,
+ "text": "{\"instances\": [{\"polygon\": [[262, 691], [270, 690], [274, 696], [272, 704], [264, 705], [260, 698]], \"confidence\": 0.88}, {\"polygon\": [[439, 512], [456, 514], [464, 526], [460, 537], [443, 539], [434, 526]], \"confidence\": 0.85}, {\"polygon\": [[336, 339], [341, 336], [345, 341], [344, 348], [338, 349], [335, 344]], \"confidence\": 0.84}, {\"polygon\": [[294, 354], [300, 353], [302, 360], [300, 367], [295, 367], [293, 360]], \"confidence\": 0.82}, {\"polygon\": [[494, 335], [499, 333], [502, 338], [500, 343], [495, 342]], \"confidence\": 0.78}, {\"polygon\": [[244, 498], [249, 497], [252, 502], [249, 507], [243, 505]], \"confidence\": 0.75}, {\"polygon\": [[361, 402], [366, 401], [368, 406], [365, 410], [361, 408]], \"confidence\": 0.72}, {\"polygon\": [[293, 700], [299, 699], [301, 704], [298, 709], [293, 706]], \"confidence\": 0.7}, {\"polygon\": [[286, 363], [291, 362], [293, 367], [289, 371], [285, 368]], \"confidence\": 0.65}, {\"polygon\": [[506, 327], [511, 326], [512, 331], [509, 334], [505, 331]], \"confidence\": 0.62}]}",
+ "error": "",
+ "tok_in": 1309,
+ "tok_out": 2514,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.055516,
+ "status": "ok",
+ "n_instances": 10
+}

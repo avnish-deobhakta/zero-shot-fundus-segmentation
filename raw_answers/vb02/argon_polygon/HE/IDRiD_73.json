@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "HE",
+ "image_id": 73,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 45.76,
+ "text": "{\"instances\": [{\"polygon\": [293, 683, 292, 692, 298, 700, 307, 701, 311, 694, 306, 685], \"confidence\": 0.95}, {\"polygon\": [390, 951, 390, 961, 398, 965, 405, 959, 402, 950], \"confidence\": 0.92}, {\"polygon\": [763, 785, 760, 801, 756, 814, 761, 816, 767, 803, 768, 786], \"confidence\": 0.88}, {\"polygon\": [392, 702, 395, 710, 404, 713, 405, 707], \"confidence\": 0.85}, {\"polygon\": [595, 340, 595, 349, 604, 349, 603, 340], \"confidence\": 0.8}, {\"polygon\": [414, 216, 415, 229, 425, 228, 425, 216], \"confidence\": 0.75}, {\"polygon\": [268, 385, 269, 397, 282, 397, 281, 384], \"confidence\": 0.7}, {\"polygon\": [309, 434, 310, 445, 321, 444, 320, 433], \"confidence\": 0.68}, {\"polygon\": [379, 918, 380, 926, 387, 926, 386, 918], \"confidence\": 0.65}, {\"polygon\": [299, 619, 300, 627, 307, 627, 306, 619], \"confidence\": 0.6}, {\"polygon\": [195, 605, 196, 617, 206, 616, 205, 605], \"confidence\": 0.55}, {\"polygon\": [147, 613, 148, 626, 157, 625, 156, 612], \"confidence\": 0.52}, {\"polygon\": [491, 754, 492, 764, 500, 764, 500, 754], \"confidence\": 0.5}]}",
+ "error": "",
+ "tok_in": 1336,
+ "tok_out": 3114,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.067624,
+ "status": "ok",
+ "n_instances": 13
+}

@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "007-3873-200",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 6.84,
+ "text": "{\"instances\":[{\"polygon\":[577,579,580,578,583,580,583,583,581,585,578,584],\"confidence\":0.69},{\"polygon\":[698,753,700,751,703,752,705,754,704,757,701,758,698,756],\"confidence\":0.55},{\"polygon\":[1498,875,1500,872,1504,871,1507,873,1508,877,1505,881,1501,882,1498,880],\"confidence\":0.67},{\"polygon\":[1506,868,1509,865,1513,866,1516,869,1516,873,1513,876,1509,874,1506,872],\"confidence\":0.55},{\"polygon\":[1538,861,1541,857,1545,856,1548,859,1548,863,1545,866,1541,867,1538,865],\"confidence\":0.41}]}",
+ "error": "",
+ "tok_in": 3544,
+ "tok_out": 225,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.037352,
+ "status": "ok",
+ "n_instances": 5
+}

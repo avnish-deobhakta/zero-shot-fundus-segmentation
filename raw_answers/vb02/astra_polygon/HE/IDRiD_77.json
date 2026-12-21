@@ -1,0 +1,18 @@
+{
+ "arm": "astra_polygon",
+ "target": "HE",
+ "image_id": 77,
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 19.94,
+ "text": "{\"instances\":[{\"polygon\":[1320,145,1329,148,1338,155,1347,156,1352,159,1356,167,1363,171,1368,183,1364,189,1357,187,1350,182,1343,182,1338,177,1334,166,1327,157],\"confidence\":0.83},{\"polygon\":[1335,189,1341,187,1347,191,1348,198,1344,202,1338,199],\"confidence\":0.62},{\"polygon\":[1344,204,1351,206,1356,214,1362,215,1367,223,1365,231,1359,232,1353,227,1349,218],\"confidence\":0.72},{\"polygon\":[1569,315,1574,317,1576,322,1573,325,1569,323,1567,319],\"confidence\":0.51},{\"polygon\":[1098,675,1102,674,1105,677,1103,682,1098,684,1095,681],\"confidence\":0.53},{\"polygon\":[1040,828,1045,827,1049,831,1048,837,1045,841,1040,839,1037,835,1037,831],\"confidence\":0.88},{\"polygon\":[1660,619,1665,618,1667,622,1665,626,1660,627,1658,623],\"confidence\":0.54},{\"polygon\":[328,947,332,944,337,946,342,950,343,955,340,960,335,961,330,957,328,953],\"confidence\":0.96},{\"polygon\":[350,956,355,955,359,958,358,962,353,963,350,960],\"confidence\":0.63},{\"polygon\":[305,958,309,956,313,959,312,963,307,964],\"confidence\":0.48},{\"polygon\":[465,929,472,923,480,921,485,925,482,937,478,942,479,949,472,958,466,965,458,967,453,962,454,953,449,952,447,946,453,940,460,940],\"confidence\":0.81},{\"polygon\":[381,1018,386,1015,390,1019,391,1023,394,1027,390,1030,384,1029,380,1025],\"confidence\":0.87},{\"polygon\":[693,1271,701,1267,711,1269,716,1274,717,1281,722,1287,717,1292,707,1294,699,1291,688,1293,679,1289,677,1282,682,1277,691,1277],\"confidence\":0.83},{\"polygon\":[1065,1218,1070,1216,1076,1219,1078,1224,1073,1228,1066,1227,1063,1223],\"confidence\":0.46}]}",
+ "error": "",
+ "tok_in": 3554,
+ "tok_out": 701,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. The image is 2048 px wide and 1360 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.056472,
+ "status": "ok",
+ "n_instances": 14
+}

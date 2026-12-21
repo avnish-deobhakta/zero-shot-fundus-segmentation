@@ -1,0 +1,17 @@
+{
+ "model_key": "astra",
+ "kind": "seg",
+ "target": "EX",
+ "image_id": "20170427190008061",
+ "model": "gpt-6.2-astra",
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"instances\":[{\"polygon\":[820,291,824,287,827,290,827,296,824,300,821,298],\"confidence\":0.46},{\"polygon\":[985,518,990,516,994,517,997,520,993,524,987,524],\"confidence\":0.35},{\"polygon\":[998,516,1002,514,1007,516,1005,521,1001,522],\"confidence\":0.35},{\"polygon\":[849,574,853,569,858,569,860,574,859,580,854,581,850,579],\"confidence\":0.36},{\"polygon\":[1265,680,1269,677,1274,678,1278,681,1281,681,1282,685,1276,689,1270,690,1265,691,1264,686],\"confidence\":0.84},{\"polygon\":[1283,673,1286,668,1288,664,1291,664,1292,668,1295,671,1292,675,1288,677,1284,676],\"confidence\":0.78},{\"polygon\":[1295,672,1299,670,1303,672,1302,676,1298,677],\"confidence\":0.43},{\"polygon\":[1313,682,1318,680,1323,682,1329,680,1333,680,1331,685,1325,688,1318,687,1314,686],\"confidence\":0.41},{\"polygon\":[1240,734,1246,731,1250,729,1254,731,1256,737,1253,740,1249,737,1244,737],\"confidence\":0.66},{\"polygon\":[1260,744,1263,742,1266,745,1264,748,1260,748],\"confidence\":0.37},{\"polygon\":[1210,757,1213,756,1216,758,1215,761,1212,761],\"confidence\":0.53},{\"polygon\":[1298,836,1301,833,1305,834,1305,838,1302,840,1299,839],\"confidence\":0.61},{\"polygon\":[1304,848,1307,845,1310,846,1310,850,1307,852,1304,851],\"confidence\":0.43},{\"polygon\":[1456,803,1459,801,1462,803,1461,806,1458,807],\"confidence\":0.38}]}",
+ "cost_usd": 0.050984,
+ "tok_in": 3548,
+ "tok_out": 565,
+ "latency_s": 13.96,
+ "status": "ok"
+}

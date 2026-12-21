@@ -1,0 +1,61 @@
+image_id,answer,what,marks,note,drusen,cls
+20170427185111357,other,drusen,yes,,True,drusen
+20170428144006815,other,reflex or sheen,yes,,False,other finding
+20170429215416790,other,drusen,partly,,True,drusen
+20170429222219419,other,drusen,,,True,drusen
+20170427091715561,normal,,,,False,normal
+20170429203344819,other,drusen,partly,,True,drusen
+20170429203349506,normal,,,,False,normal
+20170413133507278,other,artifact,,pink -> choroidal vessels,False,other finding
+20170430201121491,other,drusen,yes,,True,drusen
+20170427190008061,other,drusen,yes,,True,drusen
+20170426134053910,other,drusen,yes,,True,drusen
+20170426082359710,normal,,,,False,normal
+20170427184014775,other,drusen,yes,,True,drusen
+20170429203054497,other,drusen,yes,,True,drusen
+20170418100259938,other,drusen,yes,,True,drusen
+20170417152832053,other,artifact,yes,,False,other finding
+20170414080303709,other,"drusen, myopic or tessellated",yes,Nano Banana highlighting the choroidal vessels seen,True,drusen
+20170429212713198,other,drusen,yes,,True,drusen
+20170430195726725,normal,,,,False,normal
+20170428151436386,other,myopic or tessellated,yes,,False,other finding
+20170429225400728,other,artifact,yes,,False,other finding
+20170428111539654,other,reflex or sheen,yes,,False,other finding
+20170428091724893,other,myopic or tessellated,yes,,False,other finding
+20170429214952435,other,drusen,yes,,True,drusen
+20170429204451100,other,reflex or sheen,yes,,False,other finding
+20170428082500827,other,artifact,yes,,False,other finding
+20170414102629794,other,drusen,yes,,True,drusen
+20170420095437692,other,reflex or sheen,yes,,False,other finding
+20170429221856724,other,drusen,yes,,True,drusen
+20170420141214839,other,drusen,yes,,True,drusen
+20170430195511875,other,drusen,yes,,True,drusen
+20170428163058180,other,artifact,partly,Magenta for Gemini seems partly artifact but partly cannot see a lesion,False,other finding
+20170429221348614,normal,,,,False,normal
+20170427204739830,other,"drusen, myopic or tessellated",yes,,True,drusen
+20170429224439239,normal,,,,False,normal
+20170413112758639,other,drusen,partly,,True,drusen
+20170417105537128,other,"myopic or tessellated, reflex or sheen",yes,,False,other finding
+20170429204914816,other,drusen,yes,,True,drusen
+20170429230712355,other,reflex or sheen,yes,,False,other finding
+20170429205302250,normal,,,,False,normal
+20170414155517791,normal,,,,False,normal
+20170428090925638,other,drusen,yes,,True,drusen
+20170429210801172,other,"myopic or tessellated, drusen",yes,,True,drusen
+20170430175940285,other,"drusen, reflex or sheen",yes,,True,drusen
+20170430204301874,other,drusen,partly,,True,drusen
+20170429223751001,other,reflex or sheen,yes,,False,other finding
+20170429205648335,normal,,,,False,normal
+20170413114550593,other,artifact,partly,"Magenta doesn't really show anything, but cyan is around an artifact",False,other finding
+20170429204130322,other,reflex or sheen,,,False,other finding
+20170427092253018,normal,,,,False,normal
+20170429212956304,other,drusen,yes,,True,drusen
+20170427184431937,other,reflex or sheen,yes,,False,other finding
+20170430193255619,other,drusen,yes,,True,drusen
+20170414114604302,other,"drusen, artifact",partly,,True,drusen
+20170413151851880,other,reflex or sheen,yes,,False,other finding
+20170426085909496,normal,,,,False,normal
+20170417113313915,other,drusen,partly,"Cyan for both are drusen, but magenta for Argon seems to be on nothing",True,drusen
+20170429202013692,normal,,,,False,normal
+20170428163615176,other,"reflex or sheen, artifact",yes,,False,other finding
+20170427184207246,other,reflex or sheen,partly,Magenta seems to be on nothing,False,other finding

@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "007-4560-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 30.33,
+ "text": "{\"instances\": [{\"polygon\": [765, 503, 768, 504, 768, 507, 765, 508, 764, 505], \"confidence\": 0.85}, {\"polygon\": [561, 239, 564, 240, 564, 243, 561, 243, 560, 241], \"confidence\": 0.8}, {\"polygon\": [771, 498, 774, 499, 774, 502, 771, 502], \"confidence\": 0.65}]}",
+ "error": "",
+ "tok_in": 1303,
+ "tok_out": 1696,
+ "in_w": 2048,
+ "in_h": 1369,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.039132,
+ "status": "ok",
+ "n_instances": 3
+}

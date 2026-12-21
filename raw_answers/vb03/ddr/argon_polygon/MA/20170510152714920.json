@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "MA",
+ "image_id": "20170510152714920",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 43.95,
+ "text": "{\"instances\": [{\"polygon\": [583, 763, 580, 766, 581, 770, 585, 770, 586, 766], \"confidence\": 0.92}, {\"polygon\": [742, 340, 739, 343, 741, 346, 744, 346, 745, 342], \"confidence\": 0.88}, {\"polygon\": [611, 312, 609, 315, 610, 318, 613, 318, 614, 315], \"confidence\": 0.85}, {\"polygon\": [710, 339, 707, 342, 709, 345, 712, 345, 713, 342], \"confidence\": 0.84}, {\"polygon\": [686, 574, 683, 577, 684, 581, 688, 581, 689, 577], \"confidence\": 0.82}, {\"polygon\": [587, 473, 585, 476, 586, 479, 589, 479, 590, 476], \"confidence\": 0.78}, {\"polygon\": [669, 616, 666, 619, 667, 623, 671, 623, 672, 619], \"confidence\": 0.76}, {\"polygon\": [508, 568, 505, 571, 506, 575, 511, 574, 511, 570], \"confidence\": 0.74}, {\"polygon\": [590, 493, 587, 496, 588, 500, 592, 500, 593, 496], \"confidence\": 0.71}, {\"polygon\": [677, 374, 675, 377, 676, 380, 679, 380, 680, 377], \"confidence\": 0.68}, {\"polygon\": [575, 764, 573, 766, 574, 769, 577, 769, 578, 766], \"confidence\": 0.65}, {\"polygon\": [624, 572, 622, 575, 623, 578, 626, 578, 627, 575], \"confidence\": 0.62}, {\"polygon\": [726, 539, 722, 543, 723, 550, 728, 550, 730, 544], \"confidence\": 0.55}]}",
+ "error": "",
+ "tok_in": 1299,
+ "tok_out": 2634,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"microaneurysm (tiny round red dot)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.057876,
+ "status": "ok",
+ "n_instances": 13
+}

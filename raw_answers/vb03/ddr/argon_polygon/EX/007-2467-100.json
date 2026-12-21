@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "007-2467-100",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 49.8,
+ "text": "{\"instances\": [{\"polygon\": [846, 393, 851, 392, 856, 399, 854, 403, 848, 400], \"confidence\": 0.75}, {\"polygon\": [731, 215, 735, 215, 735, 220, 731, 220], \"confidence\": 0.7}, {\"polygon\": [503, 905, 507, 905, 507, 909, 503, 909], \"confidence\": 0.65}, {\"polygon\": [514, 897, 519, 897, 519, 902, 514, 902], \"confidence\": 0.65}, {\"polygon\": [418, 857, 422, 857, 422, 861, 418, 861], \"confidence\": 0.6}, {\"polygon\": [830, 418, 835, 418, 835, 423, 830, 423], \"confidence\": 0.6}, {\"polygon\": [840, 419, 845, 419, 845, 424, 840, 424], \"confidence\": 0.55}, {\"polygon\": [621, 169, 627, 169, 627, 176, 621, 176], \"confidence\": 0.55}, {\"polygon\": [602, 206, 607, 206, 607, 212, 602, 212], \"confidence\": 0.5}, {\"polygon\": [577, 223, 582, 223, 582, 229, 577, 229], \"confidence\": 0.5}, {\"polygon\": [520, 890, 524, 890, 524, 894, 520, 894], \"confidence\": 0.45}, {\"polygon\": [471, 906, 476, 906, 476, 911, 471, 911], \"confidence\": 0.45}, {\"polygon\": [584, 500, 588, 500, 588, 505, 584, 505], \"confidence\": 0.4}, {\"polygon\": [606, 535, 611, 535, 611, 540, 606, 540], \"confidence\": 0.4}]}",
+ "error": "",
+ "tok_in": 1287,
+ "tok_out": 3252,
+ "in_w": 2048,
+ "in_h": 1536,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.070188,
+ "status": "ok",
+ "n_instances": 14
+}

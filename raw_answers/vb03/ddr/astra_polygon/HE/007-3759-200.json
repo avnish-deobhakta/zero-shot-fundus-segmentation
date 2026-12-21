@@ -1,0 +1,19 @@
+{
+ "arm": "astra_polygon",
+ "dataset": "ddr",
+ "target": "HE",
+ "image_id": "007-3759-200",
+ "model": "gpt-6.2-astra",
+ "effort": "low",
+ "latency_s": 5.85,
+ "text": "{\"instances\":[{\"polygon\":[737,697,740,696,742,698,742,701,740,703,737,702,736,699],\"confidence\":0.63},{\"polygon\":[977,623,981,622,984,624,985,628,983,631,978,632,975,629,975,626],\"confidence\":0.52},{\"polygon\":[766,851,770,848,775,850,778,855,778,860,774,862,769,861,765,858],\"confidence\":0.6},{\"polygon\":[765,866,770,864,774,866,777,870,775,874,770,875,765,873,763,870],\"confidence\":0.46}]}",
+ "error": "",
+ "tok_in": 3554,
+ "tok_out": 169,
+ "in_w": 2048,
+ "in_h": 1365,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. The image is 2048 px wide and 1365 px tall. Coordinates are pixels with (0, 0) at the top-left corner. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.035192,
+ "status": "ok",
+ "n_instances": 4
+}

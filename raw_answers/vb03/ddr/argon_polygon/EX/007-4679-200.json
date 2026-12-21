@@ -1,0 +1,19 @@
+{
+ "arm": "argon_polygon",
+ "dataset": "ddr",
+ "target": "EX",
+ "image_id": "007-4679-200",
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 74.82,
+ "text": "{\"instances\": [{\"polygon\": [659, 456, 676, 463, 676, 480, 688, 499, 707, 502, 720, 515, 738, 517, 741, 530, 725, 539, 706, 556, 688, 562, 667, 550, 654, 528, 636, 513, 633, 495, 647, 474], \"confidence\": 0.96}, {\"polygon\": [844, 446, 858, 449, 877, 468, 896, 482, 912, 481, 926, 471, 936, 475, 942, 496, 946, 511, 964, 514, 963, 523, 939, 524, 923, 528, 904, 525, 896, 510, 881, 517, 874, 502, 854, 496, 844, 481, 825, 484, 826, 469], \"confidence\": 0.96}, {\"polygon\": [766, 753, 775, 754, 785, 771, 807, 773, 822, 787, 841, 799, 841, 809, 821, 822, 798, 834, 763, 850, 754, 846, 758, 834, 772, 823, 764, 811, 751, 811, 749, 795, 733, 784, 744, 773, 756, 771], \"confidence\": 0.95}, {\"polygon\": [708, 401, 734, 403, 740, 421, 724, 434, 712, 453, 698, 449, 697, 419], \"confidence\": 0.93}, {\"polygon\": [747, 415, 765, 421, 782, 412, 785, 432, 772, 452, 752, 452, 738, 434], \"confidence\": 0.93}, {\"polygon\": [770, 457, 787, 461, 805, 467, 807, 481, 793, 484, 780, 501, 765, 506, 763, 490, 757, 467], \"confidence\": 0.92}, {\"polygon\": [807, 404, 818, 405, 815, 426, 799, 433, 794, 422], \"confidence\": 0.9}, {\"polygon\": [722, 475, 738, 476, 739, 490, 720, 491], \"confidence\": 0.84}, {\"polygon\": [603, 675, 616, 679, 613, 702, 597, 697], \"confidence\": 0.84}, {\"polygon\": [728, 658, 740, 661, 740, 676, 726, 673], \"confidence\": 0.82}, {\"polygon\": [817, 486, 826, 486, 827, 497, 818, 497], \"confidence\": 0.81}, {\"polygon\": [835, 422, 844, 423, 843, 432, 835, 431], \"confidence\": 0.8}, {\"polygon\": [673, 435, 683, 437, 682, 449, 672, 447], \"confidence\": 0.78}, {\"polygon\": [593, 628, 603, 630, 601, 639, 591, 637], \"confidence\": 0.76}, {\"polygon\": [662, 790, 675, 795, 687, 823, 676, 831, 657, 804], \"confidence\": 0.75}, {\"polygon\": [847, 593, 860, 595, 859, 607, 845, 605], \"confidence\": 0.72}, {\"polygon\": [701, 868, 711, 869, 710, 878, 700, 877], \"confidence\": 0.7}, {\"polygon\": [724, 158, 732, 159, 731, 167, 723, 166], \"confidence\": 0.65}, {\"polygon\": [734, 141, 743, 142, 742, 150, 733, 149], \"confidence\": 0.62}, {\"polygon\": [660, 196, 668, 197, 667, 204, 659, 203], \"confidence\": 0.6}]}",
+ "error": "",
+ "tok_in": 1312,
+ "tok_out": 5060,
+ "in_w": 2048,
+ "in_h": 2048,
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.106448,
+ "status": "ok",
+ "n_instances": 20
+}

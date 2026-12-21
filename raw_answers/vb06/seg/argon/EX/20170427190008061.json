@@ -1,0 +1,17 @@
+{
+ "model_key": "argon",
+ "kind": "seg",
+ "target": "EX",
+ "image_id": "20170427190008061",
+ "model": "gemini-4-argon",
+ "prompt": "Segment every instance of \"hard exudate (small bright yellow-white deposit with sharp edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"instances\": [{\"polygon\": [617, 494, 625, 486, 637, 487, 646, 478, 654, 483, 649, 499, 634, 506, 617, 502], \"confidence\": 0.86}, {\"polygon\": [682, 549, 693, 533, 706, 534, 710, 551, 701, 569, 685, 566], \"confidence\": 0.82}, {\"polygon\": [629, 608, 642, 606, 648, 617, 640, 627, 628, 620], \"confidence\": 0.8}, {\"polygon\": [629, 630, 646, 629, 652, 642, 641, 655, 626, 648], \"confidence\": 0.78}, {\"polygon\": [707, 580, 719, 577, 738, 591, 734, 602, 717, 597, 706, 588], \"confidence\": 0.75}, {\"polygon\": [733, 488, 746, 491, 745, 508, 734, 518, 725, 511, 728, 496], \"confidence\": 0.73}, {\"polygon\": [602, 532, 609, 532, 609, 540, 602, 540], \"confidence\": 0.71}, {\"polygon\": [610, 540, 617, 540, 616, 547, 609, 547], \"confidence\": 0.7}, {\"polygon\": [612, 661, 624, 656, 630, 664, 619, 672], \"confidence\": 0.68}, {\"polygon\": [720, 471, 731, 468, 734, 475, 722, 478], \"confidence\": 0.66}, {\"polygon\": [474, 372, 488, 364, 498, 373, 487, 386, 474, 382], \"confidence\": 0.64}, {\"polygon\": [586, 553, 598, 551, 599, 562, 587, 564], \"confidence\": 0.62}, {\"polygon\": [638, 553, 655, 552, 661, 568, 649, 583, 637, 572], \"confidence\": 0.6}, {\"polygon\": [703, 501, 717, 497, 721, 506, 706, 511], \"confidence\": 0.58}, {\"polygon\": [414, 418, 424, 414, 428, 425, 417, 431], \"confidence\": 0.55}, {\"polygon\": [385, 206, 399, 199, 409, 207, 398, 217, 386, 215], \"confidence\": 0.52}, {\"polygon\": [665, 387, 676, 383, 680, 393, 668, 397], \"confidence\": 0.48}, {\"polygon\": [696, 616, 708, 614, 711, 629, 699, 634], \"confidence\": 0.45}, {\"polygon\": [584, 494, 593, 492, 595, 499, 586, 501], \"confidence\": 0.42}, {\"polygon\": [706, 348, 720, 344, 724, 355, 709, 359], \"confidence\": 0.4}]}",
+ "cost_usd": 0.073872,
+ "tok_in": 1303,
+ "tok_out": 3433,
+ "latency_s": 38.6,
+ "status": "ok"
+}

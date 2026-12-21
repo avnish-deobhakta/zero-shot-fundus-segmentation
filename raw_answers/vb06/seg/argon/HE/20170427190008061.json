@@ -1,0 +1,17 @@
+{
+ "model_key": "argon",
+ "kind": "seg",
+ "target": "HE",
+ "image_id": "20170427190008061",
+ "model": "gemini-4-argon",
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "in_w": 2048,
+ "in_h": 1365,
+ "error": "",
+ "text": "{\"instances\": [{\"polygon\": [701, 644, 708, 641, 714, 646, 715, 656, 709, 662, 701, 659], \"confidence\": 0.5}, {\"polygon\": [753, 441, 760, 439, 765, 444, 763, 452, 756, 453, 752, 448], \"confidence\": 0.4}, {\"polygon\": [543, 340, 551, 339, 553, 346, 547, 350, 542, 346], \"confidence\": 0.25}]}",
+ "cost_usd": 0.044776,
+ "tok_in": 1309,
+ "tok_out": 1977,
+ "latency_s": 33.66,
+ "status": "ok"
+}

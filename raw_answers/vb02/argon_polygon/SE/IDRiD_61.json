@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "SE",
+ "image_id": 61,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 26.6,
+ "text": "{\"instances\": [{\"polygon\": [425, 939, 415, 947, 412, 960, 415, 977, 424, 992, 436, 999, 451, 995, 459, 984, 456, 968, 444, 950, 434, 941], \"confidence\": 0.95}, {\"polygon\": [297, 810, 286, 818, 283, 831, 289, 848, 302, 861, 316, 860, 324, 848, 320, 831, 309, 816], \"confidence\": 0.85}]}",
+ "error": "",
+ "tok_in": 1332,
+ "tok_out": 1412,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"soft exudate (cotton wool spot: pale fluffy white patch with blurred edges)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.033568,
+ "status": "ok",
+ "n_instances": 2
+}

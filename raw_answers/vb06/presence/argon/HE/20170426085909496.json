@@ -1,0 +1,19 @@
+{
+ "model_key": "argon",
+ "kind": "presence",
+ "target": "HE",
+ "image_id": "20170426085909496",
+ "model": "gemini-4-argon",
+ "prompt": "Does this retinal fundus photograph show at least one \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "in_w": 2048,
+ "in_h": 1536,
+ "error": "",
+ "text": "{\"present\": false, \"probability\": 0.02}",
+ "cost_usd": 0.01448,
+ "tok_in": 1180,
+ "tok_out": 488,
+ "latency_s": 11.01,
+ "status": "ok",
+ "present": false,
+ "probability": 0.02
+}

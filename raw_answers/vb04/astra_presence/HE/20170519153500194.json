@@ -1,0 +1,16 @@
+{
+ "arm": "astra_presence",
+ "target": "HE",
+ "image_id": "20170519153500194",
+ "model": "gpt-6.2-astra",
+ "prompt": "Does this retinal fundus photograph show at least one \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\"? Look carefully over the whole image before answering. Answer with JSON only, in the form {\"present\": true or false, \"probability\": p}, where p is your probability, from 0 to 1, that at least one is present.",
+ "error": "",
+ "text": "{\"present\":true,\"probability\":0.79}",
+ "cost_usd": 0.028904,
+ "tok_in": 3433,
+ "tok_out": 36,
+ "latency_s": 4.12,
+ "status": "ok",
+ "present": true,
+ "probability": 0.79
+}

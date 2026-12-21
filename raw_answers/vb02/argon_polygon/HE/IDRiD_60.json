@@ -1,0 +1,18 @@
+{
+ "arm": "argon_polygon",
+ "target": "HE",
+ "image_id": 60,
+ "model": "gemini-4-argon",
+ "effort": "high",
+ "latency_s": 49.09,
+ "text": "{\"instances\": [{\"polygon\": [637, 408, 646, 408, 656, 419, 656, 430, 647, 444, 640, 443, 633, 428, 632, 414], \"confidence\": 0.96}, {\"polygon\": [655, 759, 661, 761, 661, 768, 651, 782, 641, 793, 636, 790, 646, 774], \"confidence\": 0.94}, {\"polygon\": [629, 704, 638, 709, 647, 725, 647, 740, 636, 742, 629, 726, 626, 710], \"confidence\": 0.91}, {\"polygon\": [392, 945, 400, 945, 406, 953, 403, 960, 395, 958, 391, 951], \"confidence\": 0.88}, {\"polygon\": [410, 772, 416, 773, 417, 781, 411, 782], \"confidence\": 0.8}, {\"polygon\": [614, 754, 620, 755, 620, 762, 614, 762], \"confidence\": 0.78}, {\"polygon\": [664, 389, 669, 389, 669, 396, 664, 395], \"confidence\": 0.76}, {\"polygon\": [604, 665, 610, 665, 610, 672, 604, 672], \"confidence\": 0.75}, {\"polygon\": [482, 317, 488, 317, 489, 324, 482, 324], \"confidence\": 0.73}, {\"polygon\": [665, 746, 671, 746, 671, 753, 665, 753], \"confidence\": 0.7}, {\"polygon\": [655, 736, 660, 736, 660, 743, 655, 743], \"confidence\": 0.68}, {\"polygon\": [628, 374, 634, 375, 634, 381, 628, 381], \"confidence\": 0.62}, {\"polygon\": [481, 906, 489, 906, 490, 915, 482, 916], \"confidence\": 0.58}, {\"polygon\": [618, 686, 625, 688, 625, 697, 618, 695], \"confidence\": 0.55}]}",
+ "error": "",
+ "tok_in": 1336,
+ "tok_out": 3294,
+ "in_w": 2048,
+ "in_h": 1360,
+ "prompt": "Segment every instance of \"retinal hemorrhage (dark red dot, blot or flame-shaped lesion; not a blood vessel)\" in this retinal fundus photograph. Coordinates are normalized to 0-1000: x runs from 0 at the left edge to 1000 at the right edge, y runs from 0 at the top edge to 1000 at the bottom edge. For each distinct instance, return a polygon tracing its outline as tightly as you can, as a flat list [x1, y1, x2, y2, ...] of at least 3 vertices, together with a confidence in [0, 1]. Use as many vertices as the shape needs. Return one entry per instance; do not merge separate instances. If there is no instance, return an empty list. Answer with JSON only, in the form {\"instances\": [{\"polygon\": [...], \"confidence\": 0.9}]}.",
+ "cost_usd": 0.071224,
+ "status": "ok",
+ "n_instances": 14
+}
